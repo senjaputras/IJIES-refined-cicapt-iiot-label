@@ -47,7 +47,6 @@ The original dataset is CICAPT-IIoT 2024, released by the Canadian Institute for
 | `data/original/Phase1_Provenance.csv` | Phase 1 benign capture |
 | `data/original/Phase2_Provenance.csv` | Phase 2 capture with corrected CSV parsing and unchanged official labels |
 | `data/refined/Phase2_Provenance_corrected.csv` | Current complete refined export |
-| `data/historical/Phase2_Provenance_corrected.csv` | Historical exact input for comparative classifiers (also retained in the classifier package) |
 
 The official label column is preserved; the new label is stored in `label_corrected`. The current and historical refined exports have different schemas and must not be substituted for one another.
 
