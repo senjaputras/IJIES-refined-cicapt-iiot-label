@@ -1,0 +1,44 @@
+RECORD-LEVEL EVALUATION
+Reference: inputs/ground_truth_phase2.csv
+
+Phase 2
+  Records: 29591
+  TP: 168 | FP: 14366 | FN: 42 | TN: 15015
+  Accuracy: 51.3095% | Precision: 1.1559% | Recall (TPR): 80.0000%
+  F1: 2.2789% | Specificity (TNR): 51.1045%
+  FPR: 48.8955% | FNR: 20.0000%
+
+Phase 1 (negative control)
+  Records: 10117
+  TP: 0 | FP: 103 | FN: 0 | TN: 10014
+  Accuracy: 98.9819% | Precision: 0.0000% | Recall (TPR): N/A
+  F1: N/A | Specificity (TNR): 98.9819%
+  FPR: 1.0181% | FNR: N/A
+
+Combined Phase 1 + Phase 2
+  Records: 39708
+  TP: 168 | FP: 14469 | FN: 42 | TN: 25029
+  Accuracy: 63.4557% | Precision: 1.1478% | Recall (TPR): 80.0000%
+  F1: 2.2631% | Specificity (TNR): 63.3678%
+  FPR: 36.6322% | FNR: 20.0000%
+
+PID/TACTIC-GROUP EVALUATION
+Reference groups: 110
+Groups scored: 102 (92.7%)
+Groups alerted: 85 | Recall: 77.3%
+
+Recall by tactic:
+  CandC                 8 / 8     recall=100.0%
+  collection           38 / 38    recall=100.0%
+  credentialAccess      6 / 7     recall=85.7%
+  defenceEvasion        1 / 22    recall=4.5%
+  discovery            13 / 15    recall=86.7%
+  exfiltration         11 / 11    recall=100.0%
+  initialAccess         1 / 1     recall=100.0%
+  lateralMovement       4 / 5     recall=80.0%
+  persistence           3 / 3     recall=100.0%
+
+RESIDUAL FALSE POSITIVES (Phase 2)
+Unique node IDs: 7157
+Inference records: 14366
+Records per unique node: 2.01
