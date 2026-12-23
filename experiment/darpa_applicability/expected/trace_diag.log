@@ -1,0 +1,22 @@
+processes: 32434 | span (h): 423237.2
+NULL parentSubject: 236 | PPID missing: 0
+
+A. PPIDs never seen as a process cid:
+  ppid  children  first_s  last_s     example_cmd
+ 2194        79      0.0     0.0           gdbus
+ 1952         7      0.0     0.0     salt-minion
+ 1917         7      0.0     0.0            cron
+ 1896         2      0.0     0.0            Xorg
+ 2403         2      0.0     0.0           gdbus
+ 1988         2      0.0     0.0 lightdm-gtk-gre
+    0         1      0.0     0.0            init
+ 2492         1      0.0     0.0     dbus-daemon
+
+B. parent UUID recorded: 32198 of 32198 | PPID == parent's cid: 100.0 %
+   mismatches: 0
+
+C. hourly Spearman: median 1.0 | hours >0.9: 7 of 9
+   wrap-arounds (1-min median PID drops >10,000): 1
+ segment     n  start_h     end_h  spearman  reused_pids
+       0 26479      0.0 423235.89  0.970244         6517
+       1  5955 423235.9 423237.16  0.999999         1899

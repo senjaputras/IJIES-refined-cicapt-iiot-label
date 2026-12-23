@@ -1,0 +1,24 @@
+processes 32,434 | t_raw==0: 509 | true span (h): 7.1
+first/last timestamp (UTC): 2018-04-13 14:03:26.766000 2018-04-13 21:09:52.143000
+
+1. NULL parentSubject: 236
+PPID is a recorded cid  False  True 
+start t=0                           
+False                       0    130
+True                      101      5
+children of unrecorded PPIDs: 101 | of which start t=0: 101 | distinct PPIDs: 8
+
+2. consecutive subjects sharing a PID: 11101
+kind
+re-exec (same pid, ppid, <1 s)          9164
+true reuse (different ppid or >60 s)    1937
+true-reuse events by hour (first 12):
+h
+0.0      27
+1.0      86
+2.0      78
+3.0      75
+4.0      18
+5.0      27
+6.0    1039
+7.0     587
