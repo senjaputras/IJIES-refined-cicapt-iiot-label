@@ -1,0 +1,20 @@
+processes: 169644 | span (h): 423237.1
+NULL parentSubject: 0 | PPID missing: 26
+
+A. PPIDs never seen as a process cid:
+ Empty DataFrame
+Columns: [ppid, children, first_s, last_s, example_cmd]
+Index: []
+
+B. parent UUID recorded: 169644 of 169644 | PPID == parent's cid: 99.98 %
+   mismatches: 26
+
+C. hourly Spearman: median 1.0 | hours >0.9: 72 of 78
+   wrap-arounds (1-min median PID drops >10,000): 5
+ segment     n   start_h     end_h  spearman  reused_pids
+       0 29266      0.00 423170.12  0.997408            1
+       1 32156 423170.12 423186.16  0.999737            3
+       2 32188 423186.17 423204.76  0.996263           20
+       3 32376 423204.77 423213.87  0.960822          200
+       4 31532 423213.87 423232.22  0.999845            3
+       5 12126 423232.22 423237.08  0.816971            0

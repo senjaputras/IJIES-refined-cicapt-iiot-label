@@ -1,0 +1,501 @@
+cid,gap_s,same_ppid,kind,prev_cmd,cmdLine
+321,0.0,False,true reuse (different ppid or >60 s),,xfce4-appfinder
+330,0.0,True,"re-exec (same pid, ppid, <1 s)",xfce4-appfinder,firefox
+363,0.0,False,true reuse (different ppid or >60 s),firefox,/usr/bin/python3 -Es /usr/bin/lsb_release -idrc
+385,0.0,False,true reuse (different ppid or >60 s),firefox,/usr/local/firefox-54.0.1/obj-x86_64-pc-linux-gnu/dist/bin/firefox -contentproc -childID 1 -isForBrowser -intPrefs 5:50|6:-1|18:0|28:1000|33:20|34:10|43:128|44:10000|48:0|50:400|51:1|52:0|53:0|58:0|59:120|60:120|133:2|134:1|147:5000|157:0|159:0|170:10000|195:24|196:32768|198:0|199:0|207:5|211:1048576|212:100|213:5000|215:600|216:4|217:1|226:2|241:60000| -boolPrefs 1:0|2:0|4:0|26:1|27:1|30:0|35:1|36:0|37:0|38:0|39:1|40:0|41:1|42:1|45:0|46:0|47:0|49:0|54:1|55:1|56:0|57:1|61:1|62:1|63:0|64:1|65:1|66:0|67:1|70:0|71:0|74:1|75:1|79:1|80:1|81:0|82:0|84:0|85:0|86:1|87:0|90:0|91:1|92:1|93:1|94:1|95:1|96:0|97:0|98:1|99:0|100:0|101:0|102:1|103:1|104:0|105:1|106:1|107:0|108:0|109:1|110:1|111:1|112:0|113:1|114:1|115:1|116:1|117:1|118:1|119:1|120:1|122:0|123:0|124:0|125:1|126:0|127:1|131:1|132:1|135:1|136:0|141:0|146:0|149:0|151:1|152:1|154:1|158:0|160:0|162:0|164:1|165:1|171:0|172:0|173:1|175:0|186:0|193:0|194:0|197:1|200:0|202:0|204:1|205:0|210:0|214:1|219:0|220:0|221:0|222:1|224:1|225:1|228:1|233:0|234:0|235:1|236:1|237:0|238:1|239:1|240:0|242:0|243:0|245:0|253:1|254:1|255:0|256:0|257:0| -stringPrefs 333A373B64656661756C747C3137343A333B312E307C3139313A3333323B20C2A0C2BCC2BDC2BEC783CB90CCB7CCB8D689D68AD783D7B4D889D88AD9AADB94DC81DC82DC83DC84E1859FE185A0E19CB5E28080E28081E28082E28083E28084E28085E28086E28087E28088E28089E2808AE2808BE2808EE2808FE28090E28099E280A4E280A7E280A8E280A9E280AAE280ABE280ACE280ADE280AEE280AFE280B9E280BAE28181E28184E28192E2819FE28593E28594E28595E28596E28597E28598E28599E2859AE2859BE2859CE2859DE2859EE2859FE28895E288B6E28EAEE295B1E2A7B6E2A7B8E2ABBBE2ABBDE2BFB0E2BFB1E2BFB2E2BFB3E2BFB4E2BFB5E2BFB6E2BFB7E2BFB8E2BFB9E2BFBAE2BFBBE38080E38082E38094E38095E380B3E382A0E385A4E3889DE3889EE38EAEE38EAFE38F86E38F9FEA9E89EFB894EFB895EFB8BFEFB99DEFB99EEFBBBFEFBC8EEFBC8FEFBDA1EFBEA0EFBFB9EFBFBAEFBFBBEFBFBCEFBFBD7C3139323A383B6D6F6465726174657C -appdir /usr/local/firefox-54.0.1/obj-x86_64-pc-linux-gnu/dist/bin/browser 330 true tab
+679,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+679,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+679,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+680,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+681,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,sh -c 2F7573722F62696E2F656E76202D6920504154483D2F7573722F6C6F63616C2F7362696E3A2F7573722F6C6F63616C2F62696E3A2F7573722F7362696E3A2F7573722F62696E3A2F7362696E3A2F62696E2072756E2D7061727473202D2D6C7362737973696E6974202F6574632F7570646174652D6D6F74642E64203E202F72756E2F6D6F74642E64796E616D69632E6E6577
+682,0.0,True,"re-exec (same pid, ppid, <1 s)",sh -c 2F7573722F62696E2F656E76202D6920504154483D2F7573722F6C6F63616C2F7362696E3A2F7573722F6C6F63616C2F62696E3A2F7573722F7362696E3A2F7573722F62696E3A2F7362696E3A2F62696E2072756E2D7061727473202D2D6C7362737973696E6974202F6574632F7570646174652D6D6F74642E64203E202F72756E2F6D6F74642E64796E616D69632E6E6577,/usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin run-parts --lsbsysinit /etc/update-motd.d
+682,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin run-parts --lsbsysinit /etc/update-motd.d,run-parts --lsbsysinit /etc/update-motd.d
+683,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/00-header
+684,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -o
+685,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -r
+686,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -m
+687,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/10-help-text
+688,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/10-help-text,uname -r
+689,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/10-help-text,grep -qs \-server
+690,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/90-updates-available
+690,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/90-updates-available,/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available
+693,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell StateDir Dir::State
+694,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell StateDir Dir::State,/usr/bin/dpkg --print-foreign-architectures
+695,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell ListDir Dir::State::Lists
+696,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell ListDir Dir::State::Lists,/usr/bin/dpkg --print-foreign-architectures
+697,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell EtcDir Dir::Etc
+698,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell EtcDir Dir::Etc,/usr/bin/dpkg --print-foreign-architectures
+699,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell SourceList Dir::Etc::sourcelist
+701,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell SourceList Dir::Etc::sourcelist,/usr/bin/dpkg --print-foreign-architectures
+702,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,find /var/lib/apt//lists/ /etc/apt//sources.list -type f -newer /var/lib/update-notifier/updates-available -print -quit
+703,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,cat /var/lib/update-notifier/updates-available
+704,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/91-release-upgrade
+704,0.028000256,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd
+706,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,/usr/bin/python3 -Es /usr/bin/lsb_release -sd
+707,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,cut 2D6420 -f4
+708,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,date +%s
+709,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,stat -c %Y /var/lib/ubuntu-release-upgrader/release-upgrade-available
+710,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,expr 1523569908 + 86400
+711,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/95-hwe-eol
+711,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/95-hwe-eol,/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol
+712,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell StateDir Dir::State
+713,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell StateDir Dir::State,/usr/bin/dpkg --print-foreign-architectures
+714,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell ListDir Dir::State::Lists
+715,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell ListDir Dir::State::Lists,/usr/bin/dpkg --print-foreign-architectures
+716,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell DpkgStatus Dir::State::status
+717,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell DpkgStatus Dir::State::status,/usr/bin/dpkg --print-foreign-architectures
+718,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell EtcDir Dir::Etc
+719,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell EtcDir Dir::Etc,/usr/bin/dpkg --print-foreign-architectures
+720,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell SourceList Dir::Etc::sourcelist
+721,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell SourceList Dir::Etc::sourcelist,/usr/bin/dpkg --print-foreign-architectures
+722,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,find /var/lib/apt//lists/ /etc/apt//sources.list //var/lib/dpkg/status -type f -newer /var/lib/update-notifier/hwe-eol -print -quit
+723,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,mktemp -p /var/lib/update-notifier
+724,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,dirname /var/lib/update-notifier/hwe-eol
+725,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,cat /var/lib/update-notifier/hwe-eol
+726,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,rm -f /var/lib/update-notifier/tmp.EsIBBCwzmb
+727,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/98-fsck-at-reboot
+727,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/98-fsck-at-reboot,/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot
+728,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,stat -c %Y /var/lib/update-notifier/fsck-at-reboot
+729,0.003999744,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,date -d 6E6F77202D2032323038352E3839207365636F6E6473 +%s
+730,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,awk 7B7072696E742024317D /proc/uptime
+731,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,date +%s
+733,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,mount
+734,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,awk 2435207E202F5E65787428327C337C3429242F207B207072696E74202431207D
+735,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,dumpe2fs -h /dev/mapper/ch68--vg-root
+738,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,grep 5E4D6F756E7420636F756E743A
+739,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cut -d: -f 2-
+742,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,grep 5E4D6178696D756D206D6F756E7420636F756E743A
+743,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cut -d: -f 2-
+746,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,grep 5E436865636B20696E74657276616C3A
+748,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cut -d: -f 2-
+749,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cut -d( -f 1
+752,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,grep 5E4E65787420636865636B2061667465723A
+753,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cut -d: -f 2-
+754,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,date -d null +%s
+755,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,dumpe2fs -h /dev/sdb1
+758,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,grep 5E4D6F756E7420636F756E743A
+759,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cut -d: -f 2-
+762,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,grep 5E4D6178696D756D206D6F756E7420636F756E743A
+764,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cut -d: -f 2-
+767,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,grep 5E436865636B20696E74657276616C3A
+768,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cut -d: -f 2-
+769,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cut -d( -f 1
+772,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,grep 5E4E65787420636865636B2061667465723A
+773,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cut -d: -f 2-
+774,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,date -d null +%s
+775,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,dumpe2fs -h /dev/sda1
+778,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,grep 5E4D6F756E7420636F756E743A
+779,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cut -d: -f 2-
+782,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,grep 5E4D6178696D756D206D6F756E7420636F756E743A
+784,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cut -d: -f 2-
+787,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,grep 5E436865636B20696E74657276616C3A
+789,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cut -d: -f 2-
+790,0.003999744,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cut -d( -f 1
+793,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,grep 5E4E65787420636865636B2061667465723A
+794,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cut -d: -f 2-
+795,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,date -d null +%s
+796,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cat /var/lib/update-notifier/fsck-at-reboot
+797,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/98-reboot-required
+797,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/98-reboot-required,/bin/sh -e /usr/lib/update-notifier/update-motd-reboot-required
+798,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+798,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+799,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,-bash
+801,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,ls /etc/bash_completion.d
+803,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,cargo --list
+804,0.003999744,True,"re-exec (same pid, ppid, <1 s)",-bash,tail -n +2
+806,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,/bin/sh /usr/bin/lesspipe
+807,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/bin/lesspipe,basename /usr/bin/lesspipe
+809,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/bin/lesspipe,dirname /usr/bin/lesspipe
+811,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,dircolors -b
+813,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,ls /etc/bash_completion.d
+815,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,cargo --list
+816,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,tail -n +2
+817,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,top
+829,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,/usr/bin/clear_console -q
+830,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+830,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+830,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+831,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+832,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,sh -c 2F7573722F62696E2F656E76202D6920504154483D2F7573722F6C6F63616C2F7362696E3A2F7573722F6C6F63616C2F62696E3A2F7573722F7362696E3A2F7573722F62696E3A2F7362696E3A2F62696E2072756E2D7061727473202D2D6C7362737973696E6974202F6574632F7570646174652D6D6F74642E64203E202F72756E2F6D6F74642E64796E616D69632E6E6577
+833,0.0,True,"re-exec (same pid, ppid, <1 s)",sh -c 2F7573722F62696E2F656E76202D6920504154483D2F7573722F6C6F63616C2F7362696E3A2F7573722F6C6F63616C2F62696E3A2F7573722F7362696E3A2F7573722F62696E3A2F7362696E3A2F62696E2072756E2D7061727473202D2D6C7362737973696E6974202F6574632F7570646174652D6D6F74642E64203E202F72756E2F6D6F74642E64796E616D69632E6E6577,/usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin run-parts --lsbsysinit /etc/update-motd.d
+833,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin run-parts --lsbsysinit /etc/update-motd.d,run-parts --lsbsysinit /etc/update-motd.d
+834,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/00-header
+835,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -o
+836,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -r
+837,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -m
+838,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/10-help-text
+839,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/10-help-text,uname -r
+840,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/10-help-text,grep -qs \-server
+841,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/90-updates-available
+841,0.004000256,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/90-updates-available,/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available
+842,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell StateDir Dir::State
+843,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell StateDir Dir::State,/usr/bin/dpkg --print-foreign-architectures
+844,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell ListDir Dir::State::Lists
+845,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell ListDir Dir::State::Lists,/usr/bin/dpkg --print-foreign-architectures
+846,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell EtcDir Dir::Etc
+847,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell EtcDir Dir::Etc,/usr/bin/dpkg --print-foreign-architectures
+848,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell SourceList Dir::Etc::sourcelist
+849,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell SourceList Dir::Etc::sourcelist,/usr/bin/dpkg --print-foreign-architectures
+850,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,find /var/lib/apt//lists/ /etc/apt//sources.list -type f -newer /var/lib/update-notifier/updates-available -print -quit
+851,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,cat /var/lib/update-notifier/updates-available
+852,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/91-release-upgrade
+852,0.032,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd
+854,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,/usr/bin/python3 -Es /usr/bin/lsb_release -sd
+855,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,cut 2D6420 -f4
+856,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,date +%s
+857,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,stat -c %Y /var/lib/ubuntu-release-upgrader/release-upgrade-available
+858,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,expr 1523569908 + 86400
+859,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/95-hwe-eol
+859,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/95-hwe-eol,/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol
+860,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell StateDir Dir::State
+861,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell StateDir Dir::State,/usr/bin/dpkg --print-foreign-architectures
+862,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell ListDir Dir::State::Lists
+863,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell ListDir Dir::State::Lists,/usr/bin/dpkg --print-foreign-architectures
+864,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell DpkgStatus Dir::State::status
+865,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell DpkgStatus Dir::State::status,/usr/bin/dpkg --print-foreign-architectures
+866,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell EtcDir Dir::Etc
+867,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell EtcDir Dir::Etc,/usr/bin/dpkg --print-foreign-architectures
+868,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell SourceList Dir::Etc::sourcelist
+869,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell SourceList Dir::Etc::sourcelist,/usr/bin/dpkg --print-foreign-architectures
+871,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,find /var/lib/apt//lists/ /etc/apt//sources.list //var/lib/dpkg/status -type f -newer /var/lib/update-notifier/hwe-eol -print -quit
+872,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,mktemp -p /var/lib/update-notifier
+873,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,dirname /var/lib/update-notifier/hwe-eol
+874,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,cat /var/lib/update-notifier/hwe-eol
+875,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,rm -f /var/lib/update-notifier/tmp.N4Kt3ZULex
+876,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/98-fsck-at-reboot
+876,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/98-fsck-at-reboot,/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot
+877,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,stat -c %Y /var/lib/update-notifier/fsck-at-reboot
+878,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,date -d 6E6F77202D2032323130362E3233207365636F6E6473 +%s
+879,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,awk 7B7072696E742024317D /proc/uptime
+880,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,date +%s
+881,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cat /var/lib/update-notifier/fsck-at-reboot
+882,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/98-reboot-required
+882,0.004000256,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/98-reboot-required,/bin/sh -e /usr/lib/update-notifier/update-motd-reboot-required
+883,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+883,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+884,0.003999744,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,-bash
+886,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,ls /etc/bash_completion.d
+888,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,cargo --list
+889,0.003999744,True,"re-exec (same pid, ppid, <1 s)",-bash,tail -n +2
+891,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,/bin/sh /usr/bin/lesspipe
+892,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/bin/lesspipe,basename /usr/bin/lesspipe
+894,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/bin/lesspipe,dirname /usr/bin/lesspipe
+896,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,dircolors -b
+898,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,ls /etc/bash_completion.d
+900,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,cargo --list
+901,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,tail -n +2
+904,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,dd if=/dev/random of=eraseme bs=1024 count=1 seek=1048576
+905,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,ls --color=auto -la eraseme
+906,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,rm -f eraseme
+907,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,/usr/bin/clear_console -q
+1098,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1098,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1098,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1099,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1100,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,sh -c 2F7573722F62696E2F656E76202D6920504154483D2F7573722F6C6F63616C2F7362696E3A2F7573722F6C6F63616C2F62696E3A2F7573722F7362696E3A2F7573722F62696E3A2F7362696E3A2F62696E2072756E2D7061727473202D2D6C7362737973696E6974202F6574632F7570646174652D6D6F74642E64203E202F72756E2F6D6F74642E64796E616D69632E6E6577
+1101,0.0,True,"re-exec (same pid, ppid, <1 s)",sh -c 2F7573722F62696E2F656E76202D6920504154483D2F7573722F6C6F63616C2F7362696E3A2F7573722F6C6F63616C2F62696E3A2F7573722F7362696E3A2F7573722F62696E3A2F7362696E3A2F62696E2072756E2D7061727473202D2D6C7362737973696E6974202F6574632F7570646174652D6D6F74642E64203E202F72756E2F6D6F74642E64796E616D69632E6E6577,/usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin run-parts --lsbsysinit /etc/update-motd.d
+1101,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin run-parts --lsbsysinit /etc/update-motd.d,run-parts --lsbsysinit /etc/update-motd.d
+1102,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/00-header
+1103,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -o
+1104,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -r
+1105,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -m
+1106,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/10-help-text
+1107,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/10-help-text,uname -r
+1108,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/10-help-text,grep -qs \-server
+1109,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/90-updates-available
+1109,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/90-updates-available,/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available
+1110,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell StateDir Dir::State
+1111,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell StateDir Dir::State,/usr/bin/dpkg --print-foreign-architectures
+1112,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell ListDir Dir::State::Lists
+1113,0.004,True,"re-exec (same pid, ppid, <1 s)",apt-config shell ListDir Dir::State::Lists,/usr/bin/dpkg --print-foreign-architectures
+1114,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell EtcDir Dir::Etc
+1115,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell EtcDir Dir::Etc,/usr/bin/dpkg --print-foreign-architectures
+1116,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell SourceList Dir::Etc::sourcelist
+1117,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell SourceList Dir::Etc::sourcelist,/usr/bin/dpkg --print-foreign-architectures
+1118,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,find /var/lib/apt//lists/ /etc/apt//sources.list -type f -newer /var/lib/update-notifier/updates-available -print -quit
+1119,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,cat /var/lib/update-notifier/updates-available
+1120,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/91-release-upgrade
+1120,0.028,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd
+1122,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,/usr/bin/python3 -Es /usr/bin/lsb_release -sd
+1123,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,cut 2D6420 -f4
+1124,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,date +%s
+1125,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,stat -c %Y /var/lib/ubuntu-release-upgrader/release-upgrade-available
+1126,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,expr 1523569908 + 86400
+1127,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/95-hwe-eol
+1127,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/95-hwe-eol,/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol
+1128,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell StateDir Dir::State
+1129,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell StateDir Dir::State,/usr/bin/dpkg --print-foreign-architectures
+1130,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell ListDir Dir::State::Lists
+1131,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell ListDir Dir::State::Lists,/usr/bin/dpkg --print-foreign-architectures
+1132,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell DpkgStatus Dir::State::status
+1133,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell DpkgStatus Dir::State::status,/usr/bin/dpkg --print-foreign-architectures
+1134,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell EtcDir Dir::Etc
+1135,0.004,True,"re-exec (same pid, ppid, <1 s)",apt-config shell EtcDir Dir::Etc,/usr/bin/dpkg --print-foreign-architectures
+1136,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell SourceList Dir::Etc::sourcelist
+1137,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell SourceList Dir::Etc::sourcelist,/usr/bin/dpkg --print-foreign-architectures
+1138,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,find /var/lib/apt//lists/ /etc/apt//sources.list //var/lib/dpkg/status -type f -newer /var/lib/update-notifier/hwe-eol -print -quit
+1139,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,mktemp -p /var/lib/update-notifier
+1140,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,dirname /var/lib/update-notifier/hwe-eol
+1141,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,cat /var/lib/update-notifier/hwe-eol
+1142,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,rm -f /var/lib/update-notifier/tmp.GVVB9ACE6m
+1143,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/98-fsck-at-reboot
+1143,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/98-fsck-at-reboot,/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot
+1144,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,stat -c %Y /var/lib/update-notifier/fsck-at-reboot
+1145,0.004,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,date -d 6E6F77202D2032323435392E3133207365636F6E6473 +%s
+1146,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,awk 7B7072696E742024317D /proc/uptime
+1147,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,date +%s
+1148,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cat /var/lib/update-notifier/fsck-at-reboot
+1149,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/98-reboot-required
+1149,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/98-reboot-required,/bin/sh -e /usr/lib/update-notifier/update-motd-reboot-required
+1150,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1150,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1151,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,-bash
+1153,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,ls /etc/bash_completion.d
+1155,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,cargo --list
+1156,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,tail -n +2
+1158,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,/bin/sh /usr/bin/lesspipe
+1159,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/bin/lesspipe,basename /usr/bin/lesspipe
+1161,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/bin/lesspipe,dirname /usr/bin/lesspipe
+1163,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,dircolors -b
+1165,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,ls /etc/bash_completion.d
+1168,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,cargo --list
+1171,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,tail -n +2
+1172,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,uptime
+1173,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,/usr/bin/clear_console -q
+1290,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1290,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1290,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1291,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1292,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,sh -c 2F7573722F62696E2F656E76202D6920504154483D2F7573722F6C6F63616C2F7362696E3A2F7573722F6C6F63616C2F62696E3A2F7573722F7362696E3A2F7573722F62696E3A2F7362696E3A2F62696E2072756E2D7061727473202D2D6C7362737973696E6974202F6574632F7570646174652D6D6F74642E64203E202F72756E2F6D6F74642E64796E616D69632E6E6577
+1293,0.0,True,"re-exec (same pid, ppid, <1 s)",sh -c 2F7573722F62696E2F656E76202D6920504154483D2F7573722F6C6F63616C2F7362696E3A2F7573722F6C6F63616C2F62696E3A2F7573722F7362696E3A2F7573722F62696E3A2F7362696E3A2F62696E2072756E2D7061727473202D2D6C7362737973696E6974202F6574632F7570646174652D6D6F74642E64203E202F72756E2F6D6F74642E64796E616D69632E6E6577,/usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin run-parts --lsbsysinit /etc/update-motd.d
+1293,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin run-parts --lsbsysinit /etc/update-motd.d,run-parts --lsbsysinit /etc/update-motd.d
+1294,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/00-header
+1295,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -o
+1296,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -r
+1297,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -m
+1298,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/10-help-text
+1299,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/10-help-text,uname -r
+1300,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/10-help-text,grep -qs \-server
+1301,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/90-updates-available
+1301,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/90-updates-available,/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available
+1302,0.004,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell StateDir Dir::State
+1303,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell StateDir Dir::State,/usr/bin/dpkg --print-foreign-architectures
+1304,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell ListDir Dir::State::Lists
+1305,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell ListDir Dir::State::Lists,/usr/bin/dpkg --print-foreign-architectures
+1306,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell EtcDir Dir::Etc
+1309,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell EtcDir Dir::Etc,/usr/bin/dpkg --print-foreign-architectures
+1310,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell SourceList Dir::Etc::sourcelist
+1311,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell SourceList Dir::Etc::sourcelist,/usr/bin/dpkg --print-foreign-architectures
+1312,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,find /var/lib/apt//lists/ /etc/apt//sources.list -type f -newer /var/lib/update-notifier/updates-available -print -quit
+1313,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,cat /var/lib/update-notifier/updates-available
+1314,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/91-release-upgrade
+1314,0.032,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd
+1316,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,/usr/bin/python3 -Es /usr/bin/lsb_release -sd
+1317,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,cut 2D6420 -f4
+1318,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,date +%s
+1319,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,stat -c %Y /var/lib/ubuntu-release-upgrader/release-upgrade-available
+1321,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,expr 1523569908 + 86400
+1322,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/95-hwe-eol
+1322,0.004,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/95-hwe-eol,/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol
+1323,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell StateDir Dir::State
+1324,0.004,True,"re-exec (same pid, ppid, <1 s)",apt-config shell StateDir Dir::State,/usr/bin/dpkg --print-foreign-architectures
+1325,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell ListDir Dir::State::Lists
+1326,0.004,True,"re-exec (same pid, ppid, <1 s)",apt-config shell ListDir Dir::State::Lists,/usr/bin/dpkg --print-foreign-architectures
+1327,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell DpkgStatus Dir::State::status
+1328,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell DpkgStatus Dir::State::status,/usr/bin/dpkg --print-foreign-architectures
+1329,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell EtcDir Dir::Etc
+1330,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell EtcDir Dir::Etc,/usr/bin/dpkg --print-foreign-architectures
+1331,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell SourceList Dir::Etc::sourcelist
+1332,0.004,True,"re-exec (same pid, ppid, <1 s)",apt-config shell SourceList Dir::Etc::sourcelist,/usr/bin/dpkg --print-foreign-architectures
+1333,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,find /var/lib/apt//lists/ /etc/apt//sources.list //var/lib/dpkg/status -type f -newer /var/lib/update-notifier/hwe-eol -print -quit
+1334,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,mktemp -p /var/lib/update-notifier
+1335,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,dirname /var/lib/update-notifier/hwe-eol
+1336,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,cat /var/lib/update-notifier/hwe-eol
+1337,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,rm -f /var/lib/update-notifier/tmp.fZhapudrKc
+1338,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/98-fsck-at-reboot
+1338,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/98-fsck-at-reboot,/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot
+1339,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,stat -c %Y /var/lib/update-notifier/fsck-at-reboot
+1340,0.004,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,date -d 6E6F77202D2032323637392E3931207365636F6E6473 +%s
+1341,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,awk 7B7072696E742024317D /proc/uptime
+1342,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,date +%s
+1343,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cat /var/lib/update-notifier/fsck-at-reboot
+1344,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/98-reboot-required
+1344,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/98-reboot-required,/bin/sh -e /usr/lib/update-notifier/update-motd-reboot-required
+1345,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1345,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1346,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,-bash
+1348,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,ls /etc/bash_completion.d
+1350,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,cargo --list
+1351,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,tail -n +2
+1353,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,/bin/sh /usr/bin/lesspipe
+1354,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/bin/lesspipe,basename /usr/bin/lesspipe
+1356,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/bin/lesspipe,dirname /usr/bin/lesspipe
+1358,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,dircolors -b
+1360,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,ls /etc/bash_completion.d
+1362,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,cargo --list
+1363,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,tail -n +2
+1364,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,who
+1365,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,/usr/bin/clear_console -q
+1372,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1372,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1372,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1373,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1374,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,sh -c 2F7573722F62696E2F656E76202D6920504154483D2F7573722F6C6F63616C2F7362696E3A2F7573722F6C6F63616C2F62696E3A2F7573722F7362696E3A2F7573722F62696E3A2F7362696E3A2F62696E2072756E2D7061727473202D2D6C7362737973696E6974202F6574632F7570646174652D6D6F74642E64203E202F72756E2F6D6F74642E64796E616D69632E6E6577
+1375,0.0,True,"re-exec (same pid, ppid, <1 s)",sh -c 2F7573722F62696E2F656E76202D6920504154483D2F7573722F6C6F63616C2F7362696E3A2F7573722F6C6F63616C2F62696E3A2F7573722F7362696E3A2F7573722F62696E3A2F7362696E3A2F62696E2072756E2D7061727473202D2D6C7362737973696E6974202F6574632F7570646174652D6D6F74642E64203E202F72756E2F6D6F74642E64796E616D69632E6E6577,/usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin run-parts --lsbsysinit /etc/update-motd.d
+1375,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin run-parts --lsbsysinit /etc/update-motd.d,run-parts --lsbsysinit /etc/update-motd.d
+1376,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/00-header
+1377,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -o
+1379,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -r
+1380,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -m
+1381,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/10-help-text
+1382,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/10-help-text,uname -r
+1383,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/10-help-text,grep -qs \-server
+1384,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/90-updates-available
+1384,0.004,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/90-updates-available,/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available
+1385,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell StateDir Dir::State
+1386,0.004,True,"re-exec (same pid, ppid, <1 s)",apt-config shell StateDir Dir::State,/usr/bin/dpkg --print-foreign-architectures
+1387,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell ListDir Dir::State::Lists
+1388,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell ListDir Dir::State::Lists,/usr/bin/dpkg --print-foreign-architectures
+1389,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell EtcDir Dir::Etc
+1390,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell EtcDir Dir::Etc,/usr/bin/dpkg --print-foreign-architectures
+1391,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell SourceList Dir::Etc::sourcelist
+1393,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell SourceList Dir::Etc::sourcelist,/usr/bin/dpkg --print-foreign-architectures
+1394,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,find /var/lib/apt//lists/ /etc/apt//sources.list -type f -newer /var/lib/update-notifier/updates-available -print -quit
+1395,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,cat /var/lib/update-notifier/updates-available
+1396,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/91-release-upgrade
+1396,0.032,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd
+1398,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,/usr/bin/python3 -Es /usr/bin/lsb_release -sd
+1399,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,cut 2D6420 -f4
+1400,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,date +%s
+1401,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,stat -c %Y /var/lib/ubuntu-release-upgrader/release-upgrade-available
+1402,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,expr 1523569908 + 86400
+1403,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/95-hwe-eol
+1403,0.004,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/95-hwe-eol,/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol
+1404,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell StateDir Dir::State
+1405,0.004,True,"re-exec (same pid, ppid, <1 s)",apt-config shell StateDir Dir::State,/usr/bin/dpkg --print-foreign-architectures
+1406,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell ListDir Dir::State::Lists
+1407,0.004,True,"re-exec (same pid, ppid, <1 s)",apt-config shell ListDir Dir::State::Lists,/usr/bin/dpkg --print-foreign-architectures
+1408,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell DpkgStatus Dir::State::status
+1409,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell DpkgStatus Dir::State::status,/usr/bin/dpkg --print-foreign-architectures
+1410,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell EtcDir Dir::Etc
+1411,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell EtcDir Dir::Etc,/usr/bin/dpkg --print-foreign-architectures
+1412,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell SourceList Dir::Etc::sourcelist
+1413,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell SourceList Dir::Etc::sourcelist,/usr/bin/dpkg --print-foreign-architectures
+1414,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,find /var/lib/apt//lists/ /etc/apt//sources.list //var/lib/dpkg/status -type f -newer /var/lib/update-notifier/hwe-eol -print -quit
+1415,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,mktemp -p /var/lib/update-notifier
+1416,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,dirname /var/lib/update-notifier/hwe-eol
+1417,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,cat /var/lib/update-notifier/hwe-eol
+1418,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,rm -f /var/lib/update-notifier/tmp.PWlpjpOEAj
+1419,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/98-fsck-at-reboot
+1419,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/98-fsck-at-reboot,/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot
+1420,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,stat -c %Y /var/lib/update-notifier/fsck-at-reboot
+1421,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,date -d 6E6F77202D2032323638322E3636207365636F6E6473 +%s
+1422,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,awk 7B7072696E742024317D /proc/uptime
+1423,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,date +%s
+1424,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cat /var/lib/update-notifier/fsck-at-reboot
+1425,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/98-reboot-required
+1425,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/98-reboot-required,/bin/sh -e /usr/lib/update-notifier/update-motd-reboot-required
+1426,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1426,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1427,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,-bash
+1429,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,ls /etc/bash_completion.d
+1431,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,cargo --list
+1432,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,tail -n +2
+1434,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,/bin/sh /usr/bin/lesspipe
+1435,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/bin/lesspipe,basename /usr/bin/lesspipe
+1437,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/bin/lesspipe,dirname /usr/bin/lesspipe
+1439,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,dircolors -b
+1441,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,ls /etc/bash_completion.d
+1443,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,cargo --list
+1444,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,tail -n +2
+1445,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,dmesg
+1446,0.004,True,"re-exec (same pid, ppid, <1 s)",-bash,/usr/bin/clear_console -q
+1448,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1448,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1448,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1449,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1450,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,sh -c 2F7573722F62696E2F656E76202D6920504154483D2F7573722F6C6F63616C2F7362696E3A2F7573722F6C6F63616C2F62696E3A2F7573722F7362696E3A2F7573722F62696E3A2F7362696E3A2F62696E2072756E2D7061727473202D2D6C7362737973696E6974202F6574632F7570646174652D6D6F74642E64203E202F72756E2F6D6F74642E64796E616D69632E6E6577
+1451,0.0,True,"re-exec (same pid, ppid, <1 s)",sh -c 2F7573722F62696E2F656E76202D6920504154483D2F7573722F6C6F63616C2F7362696E3A2F7573722F6C6F63616C2F62696E3A2F7573722F7362696E3A2F7573722F62696E3A2F7362696E3A2F62696E2072756E2D7061727473202D2D6C7362737973696E6974202F6574632F7570646174652D6D6F74642E64203E202F72756E2F6D6F74642E64796E616D69632E6E6577,/usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin run-parts --lsbsysinit /etc/update-motd.d
+1451,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin run-parts --lsbsysinit /etc/update-motd.d,run-parts --lsbsysinit /etc/update-motd.d
+1452,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/00-header
+1453,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -o
+1454,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -r
+1455,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/00-header,uname -m
+1456,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/10-help-text
+1457,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/10-help-text,uname -r
+1458,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/10-help-text,grep -qs \-server
+1459,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/90-updates-available
+1459,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/90-updates-available,/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available
+1460,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell StateDir Dir::State
+1461,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell StateDir Dir::State,/usr/bin/dpkg --print-foreign-architectures
+1462,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell ListDir Dir::State::Lists
+1463,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell ListDir Dir::State::Lists,/usr/bin/dpkg --print-foreign-architectures
+1464,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell EtcDir Dir::Etc
+1465,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell EtcDir Dir::Etc,/usr/bin/dpkg --print-foreign-architectures
+1466,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,apt-config shell SourceList Dir::Etc::sourcelist
+1467,0.004,True,"re-exec (same pid, ppid, <1 s)",apt-config shell SourceList Dir::Etc::sourcelist,/usr/bin/dpkg --print-foreign-architectures
+1468,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,find /var/lib/apt//lists/ /etc/apt//sources.list -type f -newer /var/lib/update-notifier/updates-available -print -quit
+1469,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-updates-available,cat /var/lib/update-notifier/updates-available
+1470,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/91-release-upgrade
+1470,0.028,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd
+1472,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,/usr/bin/python3 -Es /usr/bin/lsb_release -sd
+1473,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/91-release-upgrade,cut 2D6420 -f4
+1474,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,date +%s
+1475,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,stat -c %Y /var/lib/ubuntu-release-upgrader/release-upgrade-available
+1476,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/ubuntu-release-upgrader/release-upgrade-motd,expr 1523569908 + 86400
+1477,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/95-hwe-eol
+1477,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/95-hwe-eol,/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol
+1478,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell StateDir Dir::State
+1479,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell StateDir Dir::State,/usr/bin/dpkg --print-foreign-architectures
+1480,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell ListDir Dir::State::Lists
+1481,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell ListDir Dir::State::Lists,/usr/bin/dpkg --print-foreign-architectures
+1482,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell DpkgStatus Dir::State::status
+1483,0.004,True,"re-exec (same pid, ppid, <1 s)",apt-config shell DpkgStatus Dir::State::status,/usr/bin/dpkg --print-foreign-architectures
+1484,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell EtcDir Dir::Etc
+1485,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell EtcDir Dir::Etc,/usr/bin/dpkg --print-foreign-architectures
+1486,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,apt-config shell SourceList Dir::Etc::sourcelist
+1487,0.0,True,"re-exec (same pid, ppid, <1 s)",apt-config shell SourceList Dir::Etc::sourcelist,/usr/bin/dpkg --print-foreign-architectures
+1488,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,find /var/lib/apt//lists/ /etc/apt//sources.list //var/lib/dpkg/status -type f -newer /var/lib/update-notifier/hwe-eol -print -quit
+1489,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,mktemp -p /var/lib/update-notifier
+1490,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,dirname /var/lib/update-notifier/hwe-eol
+1491,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,cat /var/lib/update-notifier/hwe-eol
+1492,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh -e /usr/lib/update-notifier/update-motd-hwe-eol,rm -f /var/lib/update-notifier/tmp.pzBDn4BUpL
+1493,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/98-fsck-at-reboot
+1493,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/98-fsck-at-reboot,/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot
+1494,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,stat -c %Y /var/lib/update-notifier/fsck-at-reboot
+1495,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,date -d 6E6F77202D2032323638362E3434207365636F6E6473 +%s
+1496,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,awk 7B7072696E742024317D /proc/uptime
+1497,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,date +%s
+1498,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/lib/update-notifier/update-motd-fsck-at-reboot,cat /var/lib/update-notifier/fsck-at-reboot
+1499,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/98-reboot-required
+1499,0.004,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/98-reboot-required,/bin/sh -e /usr/lib/update-notifier/update-motd-reboot-required
+1500,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1500,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1501,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,-bash
+1503,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,ls /etc/bash_completion.d
+1505,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,cargo --list
+1506,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,tail -n +2
+1509,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,/bin/sh /usr/bin/lesspipe
+1510,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/bin/lesspipe,basename /usr/bin/lesspipe
+1512,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /usr/bin/lesspipe,dirname /usr/bin/lesspipe
+1514,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,dircolors -b
+1516,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,ls /etc/bash_completion.d
+1518,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,cargo --list
+1519,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,tail -n +2
+1520,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,sh
+1521,0.0,True,"re-exec (same pid, ppid, <1 s)",sh,du -sh /bin /boot /data /dev /etc /home /initrd.img /lib /lib64 /lost+found /media /mnt /opt /proc /prometheus.log /root /run /sbin /srv /sys /tmp /usr /var /vmlinuz
+1523,0.0,True,"re-exec (same pid, ppid, <1 s)",-bash,/usr/bin/clear_console -q
+1524,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1524,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1524,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1525,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,/usr/sbin/sshd -D -R
+1526,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/sbin/sshd -D -R,sh -c 2F7573722F62696E2F656E76202D6920504154483D2F7573722F6C6F63616C2F7362696E3A2F7573722F6C6F63616C2F62696E3A2F7573722F7362696E3A2F7573722F62696E3A2F7362696E3A2F62696E2072756E2D7061727473202D2D6C7362737973696E6974202F6574632F7570646174652D6D6F74642E64203E202F72756E2F6D6F74642E64796E616D69632E6E6577
+1527,0.0,True,"re-exec (same pid, ppid, <1 s)",sh -c 2F7573722F62696E2F656E76202D6920504154483D2F7573722F6C6F63616C2F7362696E3A2F7573722F6C6F63616C2F62696E3A2F7573722F7362696E3A2F7573722F62696E3A2F7362696E3A2F62696E2072756E2D7061727473202D2D6C7362737973696E6974202F6574632F7570646174652D6D6F74642E64203E202F72756E2F6D6F74642E64796E616D69632E6E6577,/usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin run-parts --lsbsysinit /etc/update-motd.d
+1527,0.0,True,"re-exec (same pid, ppid, <1 s)",/usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin run-parts --lsbsysinit /etc/update-motd.d,run-parts --lsbsysinit /etc/update-motd.d
+1529,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,uname -o
+1530,0.004,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,uname -r
+1531,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,uname -m
+1532,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/10-help-text
+1533,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/10-help-text,uname -r
+1534,0.0,True,"re-exec (same pid, ppid, <1 s)",/bin/sh /etc/update-motd.d/10-help-text,grep -qs \-server
+1535,0.0,True,"re-exec (same pid, ppid, <1 s)",run-parts --lsbsysinit /etc/update-motd.d,/bin/sh /etc/update-motd.d/90-updates-available
