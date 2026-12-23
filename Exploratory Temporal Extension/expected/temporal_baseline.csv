@@ -1,7 +1,0 @@
-method,accepted_parents,recovered_process_keys,same_parent_set_as_original_tree,same_recovered_set_as_original_tree
-tree,51,7052,1,1
-temporal_only_4s,366,7469,0,0
-tree_temporal_1s,51,7052,1,1
-tree_temporal_2s,51,7052,1,1
-tree_temporal_4s,51,7052,1,1
-tree_temporal_10s,51,7052,1,1
