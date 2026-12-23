@@ -62,8 +62,4 @@ match the current manuscript. The following checks also match the manuscript:
 - gap 10 and 50: 120 and 600 draws with K overlap.
 See expected/placebo_summary.csv and per-draw files for the actual rerun.
 
-Manuscript edits (Section 5.4.1):
-- Table 7, tree reconstruction P1 mean: 31.0 -> 31.1.
-- Table 7, PID gap <=2 P1 mean: 188.3 -> 184.7; P1 p95: 344 -> 342.
-- Narrative immediately after Table 7: "31.0 PIDs per draw in Phase 1"
-  -> "31.1 process keys per draw in Phase 1".
+
