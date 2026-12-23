@@ -1,0 +1,12 @@
+Comparison of the renamed output against the previously verified archive. All five conditions were rerun (1,000 draws each).
+anchor_draws.csv: byte-identical (5,000 rows)
+anchor_summary.csv: byte-identical (5 rows)
+campaign_action_mapping.csv: byte-identical (7,052 rows)
+campaign_action_reference.csv: byte-identical (45 rows)
+attack_info_coverage.csv: byte-identical (58 rows)
+action_draws.csv: byte-identical (225,000 rows)
+action_summary.csv: byte-identical (225 rows)
+contamination_action_summary.csv: byte-identical (135 rows)
+macro_action_draws.csv: byte-identical (5,000 rows)
+macro_action_summary.csv: byte-identical (5 rows)
+tables_8_10.md: byte-identical
