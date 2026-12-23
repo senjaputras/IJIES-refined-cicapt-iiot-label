@@ -21,7 +21,6 @@ The repository focuses on dataset reconstruction, annotation validation, robustn
 data/
   original/                         # Original labels, corrected CSV parsing
   refined/                          # Refined labels from the current reconstruction
-  historical/                       # Exact historical classifier input
 core/                               # Reconstruction, corroboration, Figures 2–3
 experiments/
   independent_audit/                # Example response from one auditor
