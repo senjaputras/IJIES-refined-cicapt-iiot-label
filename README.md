@@ -1,6 +1,6 @@
 # Process-tree Label Reconstruction for CICAPT-IIoT
 
-Reproducibility materials for the manuscript:
+Dataset refinement and reproducibility materials for the manuscript:
 
 **Process-tree Label Reconstruction: Refined Attack Labels for Child Processes of Unrecorded Parents in CICAPT-IIoT**
 
@@ -12,6 +12,8 @@ International Journal of Intelligent Engineering and Systems (IJIES)
 Missing parent-process records can interrupt attack-label propagation in provenance datasets. This study proposes a deterministic process-tree reconstruction method that preserves the official CICAPT-IIoT labels and recovers potentially unlabeled campaign members without tuning a PID-gap threshold. Campaign command evidence and annotation validation are evaluated separately from the reconstruction rule. Detector predictions are not used to assign refined labels.
 
 The reconstruction recovers 7,052 process keys (14,104 process records). Campaign command evidence corroborates 7,051 of these processes. The refined labels represent campaign membership, not necessarily a malicious action or a verified historical parent-child edge.
+
+The repository focuses on dataset reconstruction, annotation validation, robustness experiments, and evaluation of the refined labels. Detector evaluation uses fixed, archived predictions; detector training notebooks, model weights, feature encoders, input-preparation code, and inference implementations are not included.
 
 ## Repository structure
 
@@ -26,12 +28,7 @@ experiments/
   random_anchor/                    # Random-anchor and PID-gap comparisons
   anchor_contamination/             # Anchor contamination and action-level analysis
   controlled_missing_record_and_temporal/
-  detector/
-    training/                       # Original DualSTGNN-HFA notebook
-    input_preparation/              # Provenance replay and CSV separation
-    inference/                      # Checkpoint, feature encoders and predictions
-    confusion_matrix/               # Original detector evaluation
-    sensitivity_analysis/           # Label-error and residual-alert analysis
+  Detector Evaluation/               # Original confusion-matrix evaluation
   comparative_classifier/           # Grouped and tactic-holdout experiments
   darpa_applicability/               # THEIA and TRACE applicability checks
 ```
@@ -71,7 +68,7 @@ Obtain third-party datasets from their authorized sources and preserve their ori
 - Python 3.12 for the core reconstruction and shared anchor experiments.
 - Python 3.10+ for controlled missing-record and temporal experiments.
 - Python 3.10.12 and the pinned dependencies for comparative classifiers.
-- A compatible PyTorch and PyTorch Geometric environment for detector training and inference (scikit-learn 1.6.1 for the original encoders).
+- Python 3.10+ and pandas for the original confusion-matrix evaluation.
 
 Use separate virtual environments where package versions differ. Install the dependencies from the corresponding requirements file, where provided.
 
@@ -89,7 +86,7 @@ python core/scripts/corroboration_analysis.py data/original/Phase2_Provenance.cs
 python core/scripts/plot_figures.py core/results/reconstruction/process_labels.csv --out core/results/figures
 ```
 
-The reconstruction generates `ghost_decisions.csv`, `promoted_processes.csv`, `process_labels.csv` and `Phase2_Provenance_corrected.csv`. Corroboration analyzes these outputs without modifying their labels.
+The reconstruction generates `ghost_decisions.csv`, `promoted_processes.csv`, `process_labels.csv` and `Phase2_Provenance_corrected.csv`. Corroboration reads the saved label and missing-parent ledgers and the original capture, and writes its six evidence/summary CSVs and a run manifest separately. Corroboration never changes the reconstruction output.
 
 ### 2. Independent annotation validation
 
@@ -99,82 +96,203 @@ The public repository provides an anonymized example response from one auditor i
 
 ### 3. Reconstruction robustness experiments
 
-From the repository root, make the shared core modules available to both anchor scripts (Bash):
+These experiments evaluate the robustness, limitations, and applicability of the proposed reconstruction rule.
+
+#### 3.1 Random-anchor test — Section 5.4.1 / Table 7
+
+This experiment evaluates unintended label propagation when randomly selected PIDs are used instead of official attack anchors.
+
+Run from the repository root:
 
 ```bash
 export PYTHONPATH="$PWD/core/scripts:${PYTHONPATH:-}"
-python experiments/random_anchor/scripts/random_anchor_test.py --phase2 data/original/Phase2_Provenance.csv --phase1 data/original/Phase1_Provenance.csv --draws 1000 --seed 42 --out experiments/random_anchor/results
-python experiments/anchor_contamination/scripts/anchor_contamination.py data/original/Phase2_Provenance.csv experiments/anchor_contamination/inputs/ground_truth_phase2.csv experiments/anchor_contamination/inputs/attack_info.csv --draws 1000 --seed 42 --out experiments/anchor_contamination/results
+
+python experiments/random_anchor/scripts/random_anchor_test.py \
+  --phase2 data/original/Phase2_Provenance.csv \
+  --phase1 data/original/Phase1_Provenance.csv \
+  --draws 1000 \
+  --seed 42 \
+  --out experiments/random_anchor/results
 ```
 
-For the controlled missing-record and exploratory temporal experiments:
+The experiment selects 110 distinct anchors per draw from 4,941 Phase 1 and 5,281 Phase 2 candidate PIDs. Phase 2 excludes originally labeled and recovered PIDs.
+
+Each phase uses 1,000 draws, with seed 42 for Phase 2 and seed 43 for Phase 1. All compared rules use the same random draws. Promoted processes are counted using distinct (PID, PPID) keys.
+
+Overlap with the corroboration set K does not constitute independent ground-truth validation. Unintended promotions are not necessarily false-positive labels.
+
+**Outputs:**
+
+- `placebo_draws_phase1.csv` — individual Phase 1 draws.
+- `placebo_draws_phase2.csv` — individual Phase 2 draws, including overlap with K and official anchors.
+- `placebo_summary.csv` — aggregate statistics.
+- `table7_rows.md` — results formatted for Table 7.
+
+The `_d0` variants are inclusive diagnostic comparisons, not the comparators reported in Table 7. The 95th percentile follows the archived implementation's integer conversion.
+
+#### 3.2 Anchor contamination — Section 5.4.1 / Tables 8–10
+
+This experiment evaluates the effect of incorrect anchors on process recovery, unintended promotions, and campaign-action recovery.
+
+Run from the repository root:
+
+```bash
+export PYTHONPATH="$PWD/core/scripts:${PYTHONPATH:-}"
+
+python experiments/anchor_contamination/scripts/anchor_contamination.py \
+  data/original/Phase2_Provenance.csv \
+  experiments/anchor_contamination/inputs/ground_truth_phase2.csv \
+  experiments/anchor_contamination/inputs/attack_info.csv \
+  --draws 1000 \
+  --seed 42 \
+  --out experiments/anchor_contamination/results
+```
+
+Each condition uses 1,000 draws and 110 total anchors. Partial contamination replaces 6, 11, or 22 official anchors with randomly selected PIDs, corresponding to nominal contamination levels of 5%, 10%, and 20%.
+
+The experiment evaluates recovery of the 7,051 corroborated processes in K and additional promotions outside the official and recovered PID sets.
+
+Campaign-action recovery is evaluated across 45 reference actions covering all 7,052 recovered processes. Action identity is established using PID and normalized tactic. Thirteen cleanup entries without recovered reference groups are excluded from the macro-action denominator.
+
+**Outputs:**
+
+- `anchor_draws.csv` — individual random and contaminated-anchor draws.
+- `anchor_summary.csv` — aggregate recovery and promotion statistics.
+- `campaign_action_mapping.csv` — recovered-process mapping to campaign actions.
+- `campaign_action_reference.csv` — reference campaign-action groups.
+- `attack_info_coverage.csv` — coverage of documented campaign actions.
+- `action_draws.csv` — per-draw action-level recovery.
+- `action_summary.csv` — aggregate action-level recovery.
+- `contamination_action_summary.csv` — action recovery across contamination levels.
+- `macro_action_draws.csv` — equal-weight action recovery per draw.
+- `macro_action_summary.csv` — aggregate macro-action recovery.
+- `run_manifest.json` — input checksums, configuration, and software versions.
+- `tables_8_10.md` — results formatted for Tables 8–10.
+
+The campaign-action mapping is also used as an input to the comparative classifier experiment.
+
+#### 3.3 Controlled missing-record experiment — Section 5.4.2 / Table 11
+
+This experiment evaluates tree continuity and PID proximity under controlled removal of recorded parent processes.
+
+The input file `inputs/missing_parent_reference_cases.csv` (originally named `R22_reference_cases_candidates.csv`) contains a fixed inventory of 353 recorded parent processes selected from CICAPT-IIoT Phase 2: 41 officially labeled attack parents and 312 routine background candidates. Four cases without a preceding official anchor are reported as abstentions, leaving 349 primary evaluation cases.
+
+The inventory records parent and child PID–PPID relationships, original labels, record IDs, and the preceding official anchor. The supplied scripts validate this fixed inventory against the provenance records and official ground truth; they do not regenerate the inventory. Rename the original reference CSV to `missing_parent_reference_cases.csv` without changing its contents. For each trial, the target parent records are removed and positive labels of recorded descendants are masked. The original reference labels are retained only for evaluation.
+
+Run from the repository root:
 
 ```bash
 cd experiments/controlled_missing_record_and_temporal
-python scripts/controlled_missing_record.py ../../data/original/Phase2_Provenance.csv inputs/R22_reference_cases_candidates.csv inputs/ground_truth_phase2.csv --output results/controlled
-python scripts/temporal_extension.py ../../data/original/Phase2_Provenance.csv inputs/R22_reference_cases_candidates.csv inputs/ground_truth_phase2.csv --output results/temporal
+
+python scripts/controlled_missing_record.py \
+  ../../data/original/Phase2_Provenance.csv \
+  inputs/missing_parent_reference_cases.csv \
+  inputs/ground_truth_phase2.csv \
+  --output results/controlled
+
 cd ../..
 ```
 
-The temporal extension is exploratory and does not alter the primary refined labels.
+**Outputs:**
 
-### 4. Detector evaluation
+- `case_results.csv` — individual reference-case decisions.
+- `metrics.csv` — precision, coverage, and confusion matrix counts.
+- `paired_comparison.csv` — comparison between reconstruction rules.
+- `run_metadata.json` — configuration, input checksums, and verification results.
 
-Use the original training notebook, `DualSTGNN_HFA_MacroStage_APT_v1_1_augfirst.ipynb`, in `experiments/detector/training/`. It trains on the official labels, despite the filename of its Phase 2 input. Its archived configuration and checkpoint metadata agree; exact retraining requires the original `phase2_refined_scenario1_nr_benign.csv` input, which has not yet been verified. Adapt the notebook's Google Colab paths to your environment.
+Table 11 uses the primary parent-case evaluation. The routine NetworkManager candidates are negative reference proxies, not independently verified benign ground truth.
 
-**Input preparation.** The original `provenance_replay.py` separates provenance records into node and edge CSV files. From the repository root:
+#### 3.4 Exploratory temporal extension — Section 5.4.2 / Table 11
+
+This experiment investigates whether local timestamp information improves the discrimination of structural continuity.
+
+The evaluation uses the same controlled missing-record reference cases. Four temporal thresholds (1, 2, 4, and 10 seconds) are evaluated alongside a temporal-only comparator at 4 seconds.
+
+The temporal width is calculated using the timestamps of the nearest recorded processes below and above the missing parent PID. The removed parent's timestamp is not used to make reconstruction decisions.
+
+Run from the repository root:
 
 ```bash
-cd experiments/detector/input_preparation
-mkdir -p results
-python provenance_replay.py --input ../../../data/original/Phase1_Provenance.csv --batch-rows 300000 --sleep 0 --nodes-out results/live_nodes_phase1.csv --edges-out results/live_edges_phase1.csv
-python provenance_replay.py --input ../../../data/original/Phase2_Provenance.csv --batch-rows 300000 --sleep 0 --nodes-out results/live_nodes_phase2.csv --edges-out results/live_edges_phase2.csv
-cd ../../..
+cd experiments/controlled_missing_record_and_temporal
+
+python scripts/temporal_extension.py \
+  ../../data/original/Phase2_Provenance.csv \
+  inputs/missing_parent_reference_cases.csv \
+  inputs/ground_truth_phase2.csv \
+  --output results/temporal
+
+cd ../..
 ```
 
-Phase 1 outputs match the archived inference inputs byte for byte. Phase 2 outputs match all 35 shared original columns; the archived files additionally contain 14 LCALA metadata columns that are not model features. For exact historical inference, use the four archived graph CSVs (from `live_phase.zip`) in `experiments/detector/inference/inputs/`:
+The temporal extension imports `controlled_missing_record.py`. Both scripts must remain in the same directory. The two experiments use the same fixed reference-case inventory.
+
+**Outputs:**
+
+- `temporal_case_results.csv` — individual temporal reconstruction decisions.
+- `temporal_metrics.csv` — precision, coverage, and confusion matrix counts.
+- `temporal_baseline.csv` — verification against the unmodified capture.
+- `temporal_run_metadata.json` — configuration, assumptions, and input checksums.
+- `table11_temporal_rows.md` — temporal results formatted for Table 11.
+
+All four combined temporal thresholds preserve the original 51 accepted parents and 7,052 recovered process keys on the unmodified capture.
+
+The temporal extension is exploratory and does not replace the original parameter-free reconstruction rule or modify the primary refined labels.
+
+#### Verification
+
+Each experiment uses the original provenance captures with corrected CSV parsing and unchanged official labels, rather than the refined-label dataset.
+
+Generated results are stored under `results/`. The supplied `expected/` directories contain archived reference outputs and verification records for comparison.
+
+
+### 4. Detector evaluation — Section 5.5 / Table 14
+
+The original script evaluates the same archived DualSTGNN-HFA predictions against the official and refined labels. It does not perform detector training or inference.
+
+Use the existing `experiments/Detector Evaluation/` folder. Place the two archived prediction files in its existing `inputs/` directory alongside the supplied ground-truth files:
 
 ```text
-e50a51503b92ab85ab0cf195f96a5459dbe07345f95a8273e0f3db6c0444c9a7  live_nodes_phase1.csv
-77cef3aac2e8acfe3bbbe30fc582e1ddef8659df869bb6286b7a9723b0d3c2e8  live_edges_phase1.csv
-08a409f65e01231412df7a8eb0ae51d51008ed6b9801f4e730294463e223fb30  live_nodes_phase2.csv
-b671fa408d0fd6703b1c6e58ac7125f549495af861ea41b27be292db0111b0e1  live_edges_phase2.csv
+Detector Evaluation/
+  full_confusion_matrix_eval.py
+  inputs/
+    ground_truth_phase2.csv
+    ground_truth_phase2_corrected.csv
+    inference_alerts_phase1_default.jsonl
+    inference_alerts_phas2_default.jsonl
+  expected/
+    official.txt
+    refined.txt
 ```
 
-**Inference.** Use a compatible environment with PyTorch and PyTorch Geometric. The original checkpoint and feature encoders are retained in the inference folder. From the repository root:
+The Phase 1 and Phase 2 JSONL files contain 10,117 and 29,591 archived decisions, respectively, including non-alerts. Preserve the historical spelling `phas2` in the Phase 2 filename. Do not substitute a different Phase 2 prediction run.
+
+From the repository root:
 
 ```bash
-cd experiments/detector/inference
-python -m pip install -r requirements.txt
-sha256sum -c checksums.sha256
-mkdir -p results
-python run_inference_patched.py --model dualstgnn_hfa_macrostage_best.pt --encoders feature_encoders.pkl --nodes inputs/live_nodes_phase1.csv --edges inputs/live_edges_phase1.csv --once --centres all --lookback 4400 --threshold 0.75 --out results/phase1.jsonl
-python run_inference_patched.py --model dualstgnn_hfa_macrostage_best.pt --encoders feature_encoders.pkl --nodes inputs/live_nodes_phase2.csv --edges inputs/live_edges_phase2.csv --once --centres all --lookback 4327 --threshold 0.75 --out results/phase2.jsonl
-cd ../../..
+cd "experiments/Detector Evaluation"
+python -m pip install pandas
+
+python full_confusion_matrix_eval.py \
+  --ground-truth inputs/ground_truth_phase2.csv \
+  --phase2-alerts inputs/inference_alerts_phas2_default.jsonl \
+  --phase1-alerts inputs/inference_alerts_phase1_default.jsonl > official.txt
+
+python full_confusion_matrix_eval.py \
+  --ground-truth inputs/ground_truth_phase2_corrected.csv \
+  --phase2-alerts inputs/inference_alerts_phas2_default.jsonl \
+  --phase1-alerts inputs/inference_alerts_phase1_default.jsonl > refined.txt
+
+cd ../..
 ```
 
-These settings reproduce the archived candidate-window structures but have not been verified through a fresh model forward pass. The original archived predictions contain 10,117 Phase 1 decisions (103 alerts) and 29,591 Phase 2 decisions (14,534 alerts). Use fresh output files, because the original inference script appends to existing JSONL.
+Compare the generated `official.txt` and `refined.txt` with those in `expected/`. Use the record-level Phase 1 and Phase 2 confusion matrices for Table 14. Tables 12–13 (detector configuration and offline testing), Table 15 (sensitivity analysis), and the full Table 16 residual-alert breakdown are outside the reproduction scope of this original script. No additional detector package is required for Table 14.
 
-For Table 14, copy the archived prediction JSONL files from `inference/expected/` into `confusion_matrix/inputs/` alongside its original ground truth CSVs. From the repository root:
+The archived prediction files have the following SHA-256 checksums:
 
-```bash
-cd experiments/detector/confusion_matrix
-python full_confusion_matrix_eval.py --ground-truth inputs/ground_truth_phase2.csv --phase2-alerts inputs/inference_alerts_phas2_default.jsonl --phase1-alerts inputs/inference_alerts_phase1_default.jsonl
-python full_confusion_matrix_eval.py --ground-truth inputs/ground_truth_phase2_corrected.csv --phase2-alerts inputs/inference_alerts_phas2_default.jsonl --phase1-alerts inputs/inference_alerts_phase1_default.jsonl
-cd ../../..
+```text
+3bd09599c9f503a522e4f1f3b725746de29c3f9b2855e07cf3e7497bb496ab00  inputs/inference_alerts_phase1_default.jsonl
+ad06d0add6ea365c91c07533785560ba6dcc3e4c48ecba66f1ca5fe1161f88a0  inputs/inference_alerts_phas2_default.jsonl
 ```
-
-The Phase 2 log filename intentionally retains its historical spelling. Do not substitute a different prediction file.
-
-For Tables 15–16, use the sensitivity-analysis package, which contains the same archived predictions:
-
-```bash
-cd experiments/detector/sensitivity_analysis
-python detector_evaluation.py --phase1-data ../../../data/original/Phase1_Provenance.csv --phase2-refined ../../../data/refined/Phase2_Provenance_corrected.csv --out results
-cd ../../..
-```
-
-These evaluations keep predictions fixed and compare them under the official and refined labels on the training capture. They are not independent tests of detector generalization.
 
 ### 5. Comparative classifiers
 
@@ -183,11 +301,11 @@ From the repository root:
 ```bash
 cd experiments/comparative_classifier
 python -m pip install -r requirements.txt
-python R15_R24_classifier_experiment.py inputs/Phase2_Provenance_corrected.csv inputs/R17_action_mapping.csv inputs/attack_info.csv --out results
+python comparative_classifier_experiment.py inputs/Phase2_Provenance_corrected.csv inputs/campaign_action_mapping.csv inputs/attack_info.csv --out results
 cd ../..
 ```
 
-Use the original historical input retained in this component. Add `--prepare-only` for data preparation and split verification only (use a separate output directory). The original experiment compares official and refined training labels across representations, eight classifiers and grouped/tactic-holdout protocols.
+Use the original historical dataset retained in this component. The supplied `inputs/campaign_action_mapping.csv` is identical to `experiments/anchor_contamination/results/campaign_action_mapping.csv`, generated by `anchor_contamination.py`. It associates recovered processes with campaign actions for action-level and process-family evaluation. The archived `expected/run_manifest.json` retains the original execution paths and script hash. Add `--prepare-only` for data preparation and split verification only (use a separate output directory). The original experiment compares official and refined training labels across representations, eight classifiers and grouped/tactic-holdout protocols.
 
 ### 6. DARPA applicability checks
 
@@ -228,15 +346,15 @@ The TRACE CSV is large; the original diagnostic scripts filter to SUBJECT_PROCES
 | Independent annotation validation (example only) | Section 5.3; Table 6 |
 | Random anchor and anchor contamination | Section 5.4.1; Tables 7–10 |
 | Controlled missing-record and temporal extension | Section 5.4.2; Table 11 |
-| Detector training, inference and evaluation | Sections 5.5–5.6; Tables 12–16 |
-| Comparative classifier experiment | Section 5.7; Tables 17, 19–24 |
+| Original detector evaluation (archived predictions) | Section 5.5; Table 14 |
+| Comparative classifier experiment | Section 5.7; Tables 17–24 |
 | DARPA applicability checks | Section 5.8; Table 25 |
 
 ## Verification scope
 
 - The reconstruction, corroboration, anchor experiments, controlled missing-record and temporal results, archived prediction evaluation and DARPA diagnostics have been checked against the corresponding archived outputs or manuscript results.
 - The exploratory temporal implementation was reconstructed from the documented method and verified against the reported results. Annotation sampling and aggregation were checked separately using the retained research artifacts, but the public annotation example does not permit independent reproduction of Table 6.
-- The training notebook and checkpoint metadata match the reported configuration. Inference graph structures were verified; fresh model training and probability regeneration were not performed in the verification environment.
+- The original detector evaluation reproduces Table 14 from archived predictions. Training, inference, offline testing, label-error sensitivity, and the complete residual-alert breakdown are outside this repository's detector-evaluation scope.
 - Comparative classifier preparation reproduces the archived splits and mapping. The archived model results were checked; all classifier fits were not rerun.
 - DARPA diagnostics were rerun on extracted capture records; original raw JSON extraction was not rerun.
 
@@ -248,4 +366,4 @@ If you use these materials, please cite:
 
 > S. P. Sundara and V. Suryani, “Process-tree Label Reconstruction: Refined Attack Labels for Child Processes of Unrecorded Parents in CICAPT-IIoT,” manuscript submitted to the International Journal of Intelligent Engineering and Systems (IJIES).
 
-Please also cite the published CICAPT-IIoT dataset paper and the associated thesis listed in the Data section, as well as the original DualSTGNN research when using the model components. The final publication details and DOI can be added once assigned.
+Please also cite the published CICAPT-IIoT dataset paper and the associated thesis listed in the Data section. When using the archived predictions, cite the original DualSTGNN research. The final publication details and DOI can be added once assigned.
