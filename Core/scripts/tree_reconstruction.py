@@ -11,9 +11,6 @@ import argparse, bisect, os, sys
 import numpy as np
 import pandas as pd
 
-# ------------------------------------------------------------------ expected
-# Numbers reported in the paper for Phase 2. Printed next to the results so
-# you can see immediately whether your run reproduces them.
 EXPECTED_P2 = {
     "process records": 24_839,
     "processes (unique pid,ppid)": 12_444,
