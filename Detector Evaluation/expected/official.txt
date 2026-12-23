@@ -1,0 +1,76 @@
+===============================================================================================
+BAGIAN 1: RECORD-LEVEL (setiap window x kandidat = 1 keputusan)
+===============================================================================================
+
+--- Hanya populasi Phase2 (mixed pos+neg) ---
+  Confusion Matrix:
+                  Predicted Alert   Predicted Tidak-Alert
+  Actual Attack        TP=168             FN=42        
+  Actual Benign        FP=14366           TN=15015     
+
+  Total record  : 29591
+  Accuracy      : 51.3095%
+  Precision     : 1.1559%
+  Recall (TPR)  : 80.0000%
+  F1-score      : 2.2789%
+  Specificity   : 51.1045%  (TNR -- proporsi benign yang benar tidak dialert)
+  FPR           : 48.8955%  (proporsi benign yang SALAH dialert)
+  FNR           : 20.0000%  (proporsi attacker yang TERLEWAT)
+
+--- Hanya populasi Phase1 (kontrol negatif murni) ---
+  Confusion Matrix:
+                  Predicted Alert   Predicted Tidak-Alert
+  Actual Attack        TP=0               FN=0         
+  Actual Benign        FP=103             TN=10014     
+
+  Total record  : 10117
+  Accuracy      : 98.9819%
+  Precision     : 0.0000%
+  Recall (TPR)  : nan%
+  F1-score      : nan%
+  Specificity   : 98.9819%  (TNR -- proporsi benign yang benar tidak dialert)
+  FPR           : 1.0181%  (proporsi benign yang SALAH dialert)
+  FNR           : nan%  (proporsi attacker yang TERLEWAT)
+
+--- GABUNGAN Phase1+Phase2 (RIWAYAT UTAMA untuk tesis) ---
+  Confusion Matrix:
+                  Predicted Alert   Predicted Tidak-Alert
+  Actual Attack        TP=168             FN=42        
+  Actual Benign        FP=14469           TN=25029     
+
+  Total record  : 39708
+  Accuracy      : 63.4557%
+  Precision     : 1.1478%
+  Recall (TPR)  : 80.0000%
+  F1-score      : 2.2631%
+  Specificity   : 63.3678%  (TNR -- proporsi benign yang benar tidak dialert)
+  FPR           : 36.6322%  (proporsi benign yang SALAH dialert)
+  FNR           : 20.0000%  (proporsi attacker yang TERLEWAT)
+
+===============================================================================================
+BAGIAN 2: EVENT-LEVEL (dikelompokkan per pid+taktik ground truth)
+===============================================================================================
+Total EVENT unik (serangan nyata, per pid+taktik): 110
+Event yang minimal 1 id-nya diskor : 102 (92.7%)
+Event yang minimal 1 id-nya alert  : 85 (77.3%)  <- RECALL LEVEL-EVENT
+
+Recall level-event per taktik:
+  CandC                 8 / 8     recall=100.0%
+  collection           38 / 38    recall=100.0%
+  credentialAccess      6 / 7     recall=85.7%
+  defenceEvasion        1 / 22    recall=4.5%
+  discovery            13 / 15    recall=86.7%
+  exfiltration         11 / 11    recall=100.0%
+  initialAccess         1 / 1     recall=100.0%
+  lateralMovement       4 / 5     recall=80.0%
+  persistence           3 / 3     recall=100.0%
+
+Entitas UNIK yang alert tapi tidak ada di ground truth: 7157
+Total RECORD false-positive (menghitung duplikasi lintas window): 14366
+Rasio duplikasi record-per-entitas FP: 2.01x
+  -> Semakin tinggi rasio ini, semakin besar record-level FP MELEBIH-LEBIHKAN beban false-alarm dibanding jumlah entitas yang benar-benar perlu ditinjau analis.
+
+===============================================================================================
+BAGIAN 3: Ancestry (opsional) -- lihat trace_filesearch_burst_ancestry.py atau trace_process_lineage.py untuk analisis mendalam sampel FP
+===============================================================================================
+(Bagian ini sengaja tidak diulang di sini -- gunakan skrip ancestry terpisah bila ingin menyelidiki entitas FP tertentu secara manual.)
