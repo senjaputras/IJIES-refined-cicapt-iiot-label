@@ -348,20 +348,13 @@ The TRACE CSV is large; the original diagnostic scripts filter to SUBJECT_PROCES
 | Comparative classifier experiment | Section 5.7; Tables 17–24 |
 | DARPA applicability checks | Section 5.8; Table 25 |
 
-## Verification scope
 
-- The reconstruction, corroboration, anchor experiments, controlled missing-record and temporal results, archived prediction evaluation and DARPA diagnostics have been checked against the corresponding archived outputs or manuscript results.
-- The exploratory temporal implementation was reconstructed from the documented method and verified against the reported results. Annotation sampling and aggregation were checked separately using the retained research artifacts, but the public annotation example does not permit independent reproduction of Table 6.
-- The original detector evaluation reproduces Table 14 from archived predictions. Training, inference, offline testing, label-error sensitivity, and the complete residual-alert breakdown are outside this repository's detector-evaluation scope.
-- Comparative classifier preparation reproduces the archived splits and mapping. The archived model results were checked; all classifier fits were not rerun.
-- DARPA diagnostics were rerun on extracted capture records; original raw JSON extraction was not rerun.
+## Citation and Attribution
 
-Use fresh output directories when repeating experiments and retain the supplied checksums and expected results. Small differences in numerical rounding or training environments should not be confused with changes in label assignments.
+This repository accompanies the manuscript:
 
-## Citation and attribution
+> S. P. Sundara and V. Suryani, “Process-tree Label Reconstruction: Refined Attack Labels for Child Processes of Unrecorded Parents in CICAPT-IIoT,” currently under review.
 
-If you use these materials, please cite:
+The formal citation and DOI will be added upon publication.
 
-> S. P. Sundara and V. Suryani, “Process-tree Label Reconstruction: Refined Attack Labels for Child Processes of Unrecorded Parents in CICAPT-IIoT,” manuscript submitted to the International Journal of Intelligent Engineering and Systems (IJIES).
-
-Please also cite the published CICAPT-IIoT dataset paper and the associated thesis listed in the Data section. When using the archived predictions, cite the original DualSTGNN research. The final publication details and DOI can be added once assigned.
+Users of these materials should also acknowledge the original CICAPT-IIoT dataset publication and the associated thesis listed in the Data section, as well as the DualSTGNN research when using the archived detector predictions.
