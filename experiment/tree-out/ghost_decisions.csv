@@ -1,0 +1,486 @@
+ghost_pid,n_children,anchor,gap,accepted,reason
+1,573,,,False,no anchor below
+453,1,,,False,no anchor below
+464,1,,,False,no anchor below
+466,4,,,False,no anchor below
+470,1,,,False,no anchor below
+472,1,,,False,no anchor below
+878,1,,,False,no anchor below
+880,2,,,False,no anchor below
+888,3,,,False,no anchor below
+913,3,,,False,no anchor below
+929,1,,,False,no anchor below
+933,1,,,False,no anchor below
+944,1,,,False,no anchor below
+947,1,,,False,no anchor below
+1049,2,,,False,no anchor below
+1185,1,,,False,no anchor below
+1192,1,,,False,no anchor below
+1195,1,,,False,no anchor below
+1204,1,,,False,no anchor below
+1220,1,,,False,no anchor below
+1223,1,,,False,no anchor below
+1231,1,,,False,no anchor below
+1234,1,,,False,no anchor below
+1258,1,,,False,no anchor below
+1261,1,,,False,no anchor below
+1272,1,,,False,no anchor below
+1276,1,,,False,no anchor below
+1313,1,,,False,no anchor below
+1319,1,,,False,no anchor below
+1322,1,,,False,no anchor below
+1325,1,,,False,no anchor below
+1337,1,,,False,no anchor below
+1342,1,,,False,no anchor below
+1345,1,,,False,no anchor below
+1348,1,,,False,no anchor below
+1351,1,,,False,no anchor below
+1355,1,,,False,no anchor below
+1368,1,,,False,no anchor below
+1450,1,,,False,no anchor below
+1454,1,,,False,no anchor below
+1457,1,,,False,no anchor below
+1460,1,,,False,no anchor below
+1462,1,,,False,no anchor below
+1514,1,,,False,no anchor below
+1523,1,,,False,no anchor below
+1533,1,,,False,no anchor below
+1535,1,,,False,no anchor below
+1626,1,,,False,no anchor below
+1682,1,,,False,no anchor below
+1753,1,,,False,no anchor below
+1848,1,,,False,no anchor below
+1887,1,,,False,no anchor below
+2302,1,,,False,no anchor below
+2457,4,,,False,no anchor below
+2557,1,,,False,no anchor below
+2570,3,,,False,no anchor below
+2582,1,,,False,no anchor below
+2617,1,,,False,no anchor below
+2649,1,,,False,no anchor below
+2652,1,,,False,no anchor below
+2661,1,,,False,no anchor below
+2664,1,,,False,no anchor below
+2711,1,,,False,no anchor below
+2722,1,,,False,no anchor below
+2726,1,,,False,no anchor below
+2733,1,,,False,no anchor below
+2756,1,,,False,no anchor below
+2767,1,,,False,no anchor below
+2771,1,,,False,no anchor below
+2788,1,,,False,no anchor below
+2808,1,,,False,no anchor below
+2817,1,,,False,no anchor below
+2821,1,,,False,no anchor below
+2849,1,,,False,no anchor below
+2875,1,,,False,no anchor below
+2878,1,,,False,no anchor below
+2887,1,,,False,no anchor below
+2914,1,,,False,no anchor below
+2940,1,,,False,no anchor below
+2943,1,,,False,no anchor below
+2952,1,,,False,no anchor below
+2979,1,,,False,no anchor below
+3005,1,,,False,no anchor below
+3008,1,,,False,no anchor below
+3017,1,,,False,no anchor below
+3044,1,,,False,no anchor below
+3070,1,,,False,no anchor below
+3073,1,,,False,no anchor below
+3082,6,,,False,no anchor below
+3124,1,,,False,no anchor below
+3149,1,,,False,no anchor below
+3176,1,,,False,no anchor below
+3184,1,,,False,no anchor below
+3187,1,,,False,no anchor below
+3196,1,,,False,no anchor below
+3202,9,,,False,no anchor below
+3228,1,,,False,no anchor below
+3236,1,,,False,no anchor below
+3239,1,,,False,no anchor below
+3256,1,,,False,no anchor below
+3281,1,,,False,no anchor below
+3308,1,,,False,no anchor below
+3316,1,,,False,no anchor below
+3319,1,,,False,no anchor below
+3328,1,,,False,no anchor below
+3355,1,,,False,no anchor below
+3363,1,,,False,no anchor below
+3366,1,,,False,no anchor below
+3791,1,,,False,no anchor below
+3794,1,,,False,no anchor below
+3797,1,,,False,no anchor below
+3802,1,,,False,no anchor below
+3814,1,,,False,no anchor below
+3817,1,,,False,no anchor below
+3820,1,,,False,no anchor below
+3825,1,,,False,no anchor below
+4047,1,,,False,no anchor below
+4127,59,,,False,no anchor below
+4438,1,4437.0,1.0,True,interval clean
+7634,1,7633.0,1.0,True,interval clean
+11180,1,11179.0,1.0,True,interval clean
+14422,1,14421.0,1.0,True,interval clean
+18198,1,18197.0,1.0,True,interval clean
+21579,1,21578.0,1.0,True,interval clean
+25166,1,25165.0,1.0,True,interval clean
+28351,1,28350.0,1.0,True,interval clean
+31273,1,31272.0,1.0,True,interval clean
+32833,1,31272.0,1561.0,False,recorded PID 31537 (parent [1716]) not in anchor tree
+32836,1,31272.0,1564.0,False,recorded PID 31537 (parent [1716]) not in anchor tree
+32839,1,31272.0,1567.0,False,recorded PID 31537 (parent [1716]) not in anchor tree
+32842,1,31272.0,1570.0,False,recorded PID 31537 (parent [1716]) not in anchor tree
+32856,1,31272.0,1584.0,False,recorded PID 31537 (parent [1716]) not in anchor tree
+32861,1,31272.0,1589.0,False,recorded PID 31537 (parent [1716]) not in anchor tree
+32864,1,31272.0,1592.0,False,recorded PID 31537 (parent [1716]) not in anchor tree
+32867,1,31272.0,1595.0,False,recorded PID 31537 (parent [1716]) not in anchor tree
+34891,1,34890.0,1.0,True,interval clean
+37938,1,37937.0,1.0,True,interval clean
+40760,1,40759.0,1.0,True,interval clean
+41085,1,40759.0,326.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41108,1,40759.0,349.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41135,1,40759.0,376.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41161,1,40759.0,402.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41164,1,40759.0,405.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41173,1,40759.0,414.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41184,1,40759.0,425.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41226,1,40759.0,467.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41236,1,40759.0,477.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41252,1,40759.0,493.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41257,1,40759.0,498.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41272,1,40759.0,513.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41276,1,40759.0,517.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41283,1,40759.0,524.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41295,1,40759.0,536.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41329,1,40759.0,570.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41339,1,40759.0,580.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41343,1,40759.0,584.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41363,1,40759.0,604.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41389,1,40759.0,630.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41392,1,40759.0,633.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41401,1,40759.0,642.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41428,1,40759.0,669.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41454,1,40759.0,695.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41457,1,40759.0,698.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41466,1,40759.0,707.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41493,1,40759.0,734.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41519,1,40759.0,760.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41522,1,40759.0,763.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41531,1,40759.0,772.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41560,1,40759.0,801.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41586,1,40759.0,827.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41589,1,40759.0,830.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41598,6,40759.0,839.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41928,1,40759.0,1169.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41931,1,40759.0,1172.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41934,1,40759.0,1175.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41939,1,40759.0,1180.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41951,1,40759.0,1192.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41957,1,40759.0,1198.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41960,1,40759.0,1201.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+41963,1,40759.0,1204.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43769,9,40759.0,3010.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43773,1,40759.0,3014.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43781,1,40759.0,3022.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43806,2,40759.0,3047.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43809,2,40759.0,3050.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43812,2,40759.0,3053.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43815,2,40759.0,3056.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43818,2,40759.0,3059.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43821,2,40759.0,3062.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43824,2,40759.0,3065.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43827,2,40759.0,3068.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43830,2,40759.0,3071.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43833,2,40759.0,3074.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43836,2,40759.0,3077.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43839,2,40759.0,3080.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43842,2,40759.0,3083.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43845,2,40759.0,3086.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43848,2,40759.0,3089.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43851,2,40759.0,3092.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43854,2,40759.0,3095.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43857,2,40759.0,3098.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43860,2,40759.0,3101.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43863,2,40759.0,3104.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43866,2,40759.0,3107.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43869,2,40759.0,3110.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43872,2,40759.0,3113.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43875,2,40759.0,3116.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43878,2,40759.0,3119.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43881,2,40759.0,3122.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43937,2,40759.0,3178.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43940,2,40759.0,3181.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43944,2,40759.0,3185.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43947,2,40759.0,3188.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43950,2,40759.0,3191.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43953,2,40759.0,3194.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43956,2,40759.0,3197.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43959,2,40759.0,3200.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43962,2,40759.0,3203.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43965,2,40759.0,3206.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43968,2,40759.0,3209.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43971,2,40759.0,3212.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43974,2,40759.0,3215.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+43977,2,40759.0,3218.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44003,2,40759.0,3244.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44006,2,40759.0,3247.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44009,2,40759.0,3250.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44012,2,40759.0,3253.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44015,2,40759.0,3256.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44018,2,40759.0,3259.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44021,2,40759.0,3262.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44024,2,40759.0,3265.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44027,2,40759.0,3268.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44031,2,40759.0,3272.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44034,2,40759.0,3275.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44037,2,40759.0,3278.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44040,2,40759.0,3281.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44043,2,40759.0,3284.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44046,2,40759.0,3287.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44049,2,40759.0,3290.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44053,2,40759.0,3294.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44056,2,40759.0,3297.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44059,2,40759.0,3300.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44062,2,40759.0,3303.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44065,2,40759.0,3306.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44068,2,40759.0,3309.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44071,2,40759.0,3312.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44074,2,40759.0,3315.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44077,2,40759.0,3318.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44085,2,40759.0,3326.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44101,4,40759.0,3342.0,False,recorded PID 40777 (parent [1716]) not in anchor tree
+44857,1,44856.0,1.0,True,interval clean
+46601,2,44856.0,1745.0,False,recorded PID 44864 (parent [1]) not in anchor tree
+46604,2,44856.0,1748.0,False,recorded PID 44864 (parent [1]) not in anchor tree
+46607,2,44856.0,1751.0,False,recorded PID 44864 (parent [1]) not in anchor tree
+46610,2,44856.0,1754.0,False,recorded PID 44864 (parent [1]) not in anchor tree
+46613,2,44856.0,1757.0,False,recorded PID 44864 (parent [1]) not in anchor tree
+47569,1,47568.0,1.0,True,interval clean
+49623,1,47568.0,2055.0,False,recorded PID 47705 (parent [1716]) not in anchor tree
+49626,1,47568.0,2058.0,False,recorded PID 47705 (parent [1716]) not in anchor tree
+49629,1,47568.0,2061.0,False,recorded PID 47705 (parent [1716]) not in anchor tree
+49634,1,47568.0,2066.0,False,recorded PID 47705 (parent [1716]) not in anchor tree
+49646,1,47568.0,2078.0,False,recorded PID 47705 (parent [1716]) not in anchor tree
+49649,1,47568.0,2081.0,False,recorded PID 47705 (parent [1716]) not in anchor tree
+49652,1,47568.0,2084.0,False,recorded PID 47705 (parent [1716]) not in anchor tree
+49657,1,47568.0,2089.0,False,recorded PID 47705 (parent [1716]) not in anchor tree
+50512,1,50511.0,1.0,True,interval clean
+51467,1,50515.0,952.0,False,recorded PID 51154 (parent [1]) not in anchor tree
+51470,1,50515.0,955.0,False,recorded PID 51154 (parent [1]) not in anchor tree
+51473,1,50515.0,958.0,False,recorded PID 51154 (parent [1]) not in anchor tree
+51478,1,50515.0,963.0,False,recorded PID 51154 (parent [1]) not in anchor tree
+51490,1,50515.0,975.0,False,recorded PID 51154 (parent [1]) not in anchor tree
+51493,1,50515.0,978.0,False,recorded PID 51154 (parent [1]) not in anchor tree
+51496,1,50515.0,981.0,False,recorded PID 51154 (parent [1]) not in anchor tree
+51501,1,50515.0,986.0,False,recorded PID 51154 (parent [1]) not in anchor tree
+53149,1,53148.0,1.0,True,interval clean
+56159,1,56158.0,1.0,True,interval clean
+59406,1,59405.0,1.0,True,interval clean
+59431,1,59430.0,1.0,True,interval clean
+59438,2554,59437.0,1.0,True,interval clean
+64529,1,64528.0,1.0,True,interval clean
+64554,1,64553.0,1.0,True,interval clean
+64561,4449,64560.0,1.0,True,interval clean
+71773,1,71772.0,1.0,True,interval clean
+75626,1,75625.0,1.0,True,interval clean
+78246,1,78245.0,1.0,True,interval clean
+82036,1,82035.0,1.0,True,interval clean
+85043,1,82041.0,3002.0,False,recorded PID 82846 (parent [1]) not in anchor tree
+85046,1,82041.0,3005.0,False,recorded PID 82846 (parent [1]) not in anchor tree
+85049,1,82041.0,3008.0,False,recorded PID 82846 (parent [1]) not in anchor tree
+85052,1,82041.0,3011.0,False,recorded PID 82846 (parent [1]) not in anchor tree
+85064,1,82041.0,3023.0,False,recorded PID 82846 (parent [1]) not in anchor tree
+85067,1,82041.0,3026.0,False,recorded PID 82846 (parent [1]) not in anchor tree
+85070,1,82041.0,3029.0,False,recorded PID 82846 (parent [1]) not in anchor tree
+85073,1,82041.0,3032.0,False,recorded PID 82846 (parent [1]) not in anchor tree
+85808,1,85807.0,1.0,True,interval clean
+89731,1,89730.0,1.0,True,interval clean
+92386,1,92385.0,1.0,True,interval clean
+94962,1,94961.0,1.0,True,interval clean
+98271,1,98270.0,1.0,True,interval clean
+101567,1,101566.0,1.0,True,interval clean
+105455,1,105454.0,1.0,True,interval clean
+108684,1,108683.0,1.0,True,interval clean
+111520,1,111519.0,1.0,True,interval clean
+114312,1,114311.0,1.0,True,interval clean
+116318,1,114311.0,2007.0,False,recorded PID 114897 (parent [1]) not in anchor tree
+116321,1,114311.0,2010.0,False,recorded PID 114897 (parent [1]) not in anchor tree
+116324,1,114311.0,2013.0,False,recorded PID 114897 (parent [1]) not in anchor tree
+116327,1,114311.0,2016.0,False,recorded PID 114897 (parent [1]) not in anchor tree
+116341,1,114311.0,2030.0,False,recorded PID 114897 (parent [1]) not in anchor tree
+116344,1,114311.0,2033.0,False,recorded PID 114897 (parent [1]) not in anchor tree
+116349,1,114311.0,2038.0,False,recorded PID 114897 (parent [1]) not in anchor tree
+116352,1,114311.0,2041.0,False,recorded PID 114897 (parent [1]) not in anchor tree
+117577,1,117576.0,1.0,True,interval clean
+120443,1,120442.0,1.0,True,interval clean
+123480,1,123479.0,1.0,True,interval clean
+123485,1,123483.0,2.0,True,interval clean
+126770,1,123489.0,3281.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+126795,1,123489.0,3306.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+126825,1,123489.0,3336.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+126851,1,123489.0,3362.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+126854,1,123489.0,3365.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+126863,1,123489.0,3374.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+126870,1,123489.0,3381.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+126916,1,123489.0,3427.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+126926,1,123489.0,3437.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+126930,1,123489.0,3441.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+126933,1,123489.0,3444.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+126964,1,123489.0,3475.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+126966,1,123489.0,3477.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+126972,1,123489.0,3483.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+126986,1,123489.0,3497.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127015,1,123489.0,3526.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127025,1,123489.0,3536.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127028,1,123489.0,3539.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127051,1,123489.0,3562.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127077,1,123489.0,3588.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127080,1,123489.0,3591.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127089,1,123489.0,3600.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127116,1,123489.0,3627.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127142,1,123489.0,3653.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127145,1,123489.0,3656.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127154,1,123489.0,3665.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127181,1,123489.0,3692.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127207,1,123489.0,3718.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127210,1,123489.0,3721.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127219,1,123489.0,3730.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127246,1,123489.0,3757.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127272,1,123489.0,3783.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127275,1,123489.0,3786.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+127286,6,123489.0,3797.0,False,recorded PID 123589 (parent [980]) not in anchor tree
+128299,1,128298.0,1.0,True,interval clean
+131779,2,128302.0,3477.0,False,recorded PID 128448 (parent [1716]) not in anchor tree
+131782,2,128302.0,3480.0,False,recorded PID 128448 (parent [1716]) not in anchor tree
+131785,2,128302.0,3483.0,False,recorded PID 128448 (parent [1716]) not in anchor tree
+131788,2,128302.0,3486.0,False,recorded PID 128448 (parent [1716]) not in anchor tree
+131794,2,128302.0,3492.0,False,recorded PID 128448 (parent [1716]) not in anchor tree
+131907,1,131906.0,1.0,True,interval clean
+132237,1,131920.0,317.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+132240,1,131920.0,320.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+132243,1,131920.0,323.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+132246,1,131920.0,326.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+132262,1,131920.0,342.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+132265,1,131920.0,345.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+132271,1,131920.0,351.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+132275,1,131920.0,355.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+132338,1,131920.0,418.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+132341,1,131920.0,421.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+132346,1,131920.0,426.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+132349,1,131920.0,429.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+132361,1,131920.0,441.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+132366,1,131920.0,446.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+132371,1,131920.0,451.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+132374,1,131920.0,454.0,False,recorded PID 132157 (parent [1]) not in anchor tree
+135355,1,135354.0,1.0,True,interval clean
+138107,1,138106.0,1.0,True,interval clean
+138110,1,138106.0,4.0,True,interval clean
+139218,1,138106.0,1112.0,False,recorded PID 138658 (parent [1]) not in anchor tree
+139221,1,138106.0,1115.0,False,recorded PID 138658 (parent [1]) not in anchor tree
+139224,1,138106.0,1118.0,False,recorded PID 138658 (parent [1]) not in anchor tree
+139229,1,138106.0,1123.0,False,recorded PID 138658 (parent [1]) not in anchor tree
+139241,1,138106.0,1135.0,False,recorded PID 138658 (parent [1]) not in anchor tree
+139244,1,138106.0,1138.0,False,recorded PID 138658 (parent [1]) not in anchor tree
+139247,1,138106.0,1141.0,False,recorded PID 138658 (parent [1]) not in anchor tree
+139250,1,138106.0,1144.0,False,recorded PID 138658 (parent [1]) not in anchor tree
+141901,1,141900.0,1.0,True,interval clean
+144447,1,144446.0,1.0,True,interval clean
+147358,1,147357.0,1.0,True,interval clean
+149941,1,149940.0,1.0,True,interval clean
+152567,1,152566.0,1.0,True,interval clean
+157965,1,152612.0,5353.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+157968,1,152612.0,5356.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+157971,1,152612.0,5359.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+157976,1,152612.0,5364.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+157988,1,152612.0,5376.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+157993,1,152612.0,5381.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+157996,1,152612.0,5384.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+157999,1,152612.0,5387.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+174477,1,152612.0,21865.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+174480,1,152612.0,21868.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+174483,1,152612.0,21871.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+174486,1,152612.0,21874.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+174502,1,152612.0,21890.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+174507,1,152612.0,21895.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+174510,1,152612.0,21898.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+174513,1,152612.0,21901.0,False,recorded PID 152712 (parent [1]) not in anchor tree
+188081,1,181578.0,6503.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+188084,1,181578.0,6506.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+188087,1,181578.0,6509.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+188090,1,181578.0,6512.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+188102,1,181578.0,6524.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+188106,1,181578.0,6528.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+188112,1,181578.0,6534.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+188115,1,181578.0,6537.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+190815,1,181578.0,9237.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+190818,1,181578.0,9240.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+190823,1,181578.0,9245.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+190826,1,181578.0,9248.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+190838,1,181578.0,9260.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+190842,1,181578.0,9264.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+190847,1,181578.0,9269.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+190850,1,181578.0,9272.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+193260,1,181578.0,11682.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+193263,1,181578.0,11685.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+193266,1,181578.0,11688.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+193271,1,181578.0,11693.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+193283,1,181578.0,11705.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+193286,1,181578.0,11708.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+193291,1,181578.0,11713.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+193294,1,181578.0,11716.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204708,1,181578.0,23130.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204730,1,181578.0,23152.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204762,1,181578.0,23184.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204788,1,181578.0,23210.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204791,1,181578.0,23213.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204800,1,181578.0,23222.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204827,1,181578.0,23249.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204853,1,181578.0,23275.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204856,1,181578.0,23278.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204865,1,181578.0,23287.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204892,1,181578.0,23314.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204918,1,181578.0,23340.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204921,1,181578.0,23343.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204930,1,181578.0,23352.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204957,1,181578.0,23379.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204983,1,181578.0,23405.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204986,1,181578.0,23408.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+204995,1,181578.0,23417.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205012,1,181578.0,23434.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205048,1,181578.0,23470.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205074,1,181578.0,23496.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205077,1,181578.0,23499.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205085,1,181578.0,23507.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205097,1,181578.0,23519.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205100,1,181578.0,23522.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205104,1,181578.0,23526.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205115,1,181578.0,23537.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205161,1,181578.0,23583.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205178,1,181578.0,23600.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205196,1,181578.0,23618.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205201,1,181578.0,23623.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205204,1,181578.0,23626.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205209,1,181578.0,23631.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+205227,6,181578.0,23649.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+209844,2,181578.0,28266.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+209847,2,181578.0,28269.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+209850,2,181578.0,28272.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+209853,2,181578.0,28275.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+209856,2,181578.0,28278.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+210141,1,181578.0,28563.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+232601,1,181578.0,51023.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+232604,1,181578.0,51026.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+232609,1,181578.0,51031.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+232612,1,181578.0,51034.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+232624,1,181578.0,51046.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+232627,1,181578.0,51049.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+232632,1,181578.0,51054.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+232635,1,181578.0,51057.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+242753,1,181578.0,61175.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+242756,1,181578.0,61178.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+242759,1,181578.0,61181.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+242762,1,181578.0,61184.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+242776,1,181578.0,61198.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+242779,1,181578.0,61201.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+242782,1,181578.0,61204.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
+242785,1,181578.0,61207.0,False,recorded PID 181586 (parent [1716]) not in anchor tree
