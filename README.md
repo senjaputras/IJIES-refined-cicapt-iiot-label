@@ -18,6 +18,7 @@ The repository provides reconstruction code, precondition diagnostics, independe
 ## Repository structure
 
 ```text
+Detector Evaluation/               # Original confusion-matrix evaluation
 data/
   original/                         # Original labels, corrected CSV parsing
   refined/                          # Official labels plus candidate annotations
@@ -29,7 +30,6 @@ experiment/
   random_anchor/                    # Random-anchor and PID-gap comparisons
   anchor_contamination/             # Anchor contamination and action-level analysis
   controlled_missing_record_and_temporal/
-  Detector Evaluation/               # Original confusion-matrix evaluation
   comparative_classifier/           # Grouped and tactic-holdout experiments
   darpa_applicability/               # THEIA and TRACE applicability checks
 ```
@@ -340,7 +340,7 @@ Generated results are stored under `results/`. The supplied `expected/` director
 
 The original script evaluates the same archived DualSTGNN-HFA predictions against the official and refined labels. It does not perform detector training or inference.
 
-Use the existing `experiment/Detector Evaluation/` folder. Place the two archived prediction files in its existing `inputs/` directory alongside the supplied ground-truth files:
+Use the existing `Detector Evaluation/` folder. Place the two archived prediction files in its existing `inputs/` directory alongside the supplied ground-truth files:
 
 ```text
 Detector Evaluation/
@@ -360,7 +360,7 @@ The Phase 1 and Phase 2 JSONL files contain 10,117 and 29,591 archived decisions
 From the repository root:
 
 ```bash
-cd "experiment/Detector Evaluation"
+cd "Detector Evaluation"
 python -m pip install pandas
 
 python full_confusion_matrix_eval.py \
