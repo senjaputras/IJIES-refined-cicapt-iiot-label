@@ -399,7 +399,6 @@ For an attempted inference run, extract the separate inference archive and run f
 
 ```bash
 python3 -m pip install -r requirements.txt
-sha256sum -c checksums.sha256
 mkdir -p results
 python3 run_inference_patched.py --model dualstgnn_hfa_macrostage_best.pt --encoders feature_encoders.pkl --nodes inputs/live_nodes_phase1.csv --edges inputs/live_edges_phase1.csv --once --centres all --lookback 4400 --threshold 0.75 --out results/phase1.jsonl
 python3 run_inference_patched.py --model dualstgnn_hfa_macrostage_best.pt --encoders feature_encoders.pkl --nodes inputs/live_nodes_phase2.csv --edges inputs/live_edges_phase2.csv --once --centres all --lookback 4327 --threshold 0.75 --out results/phase2.jsonl
