@@ -395,7 +395,7 @@ Table 13 reports **offline diagnostic results on a contaminated test split**, no
 
 The separate training notebook (`DualSTGNN_HFA_MacroStage_APT_v1_1.ipynb`) and inference archive contain the adapted training implementation, trained checkpoint, feature encoders, inference scripts, four graph input CSVs and archived predictions. Keep the inference archive's internal directory layout.
 
-For an attempted inference run, extract the separate inference archive and run from its root:
+Extract the graph inputs in inference/inputs/ and run the following commands from the inference/ directory:
 
 ```bash
 python3 -m pip install -r requirements.txt
