@@ -11,19 +11,21 @@ International Journal of Intelligent Engineering and Systems (IJIES)
 
 Missing parent-process records can interrupt attack-label propagation in provenance datasets. This study proposes a deterministic process-tree reconstruction method that preserves the official CICAPT-IIoT labels and recovers potentially unlabeled campaign members without tuning a PID-gap threshold. Campaign command evidence and annotation validation are evaluated separately from the reconstruction rule. Detector predictions are not used to assign refined labels.
 
-The reconstruction recovers 7,052 process keys (14,104 process records). Campaign command evidence corroborates 7,051 of these processes. The refined labels represent campaign membership, not necessarily a malicious action or a verified historical parent-child edge.
+The reconstruction recovers 7,052 process keys (14,104 process records). Campaign command evidence corroborates 7,051 of these processes. The additional labels are candidate annotations of campaign membership, not necessarily malicious actions or operationally verified historical parent-child relationships. The available evidence supports the assignments but does not conclusively establish all operational preconditions.
 
-The repository focuses on dataset reconstruction, annotation validation, robustness experiments, and evaluation of the refined labels. Detector evaluation uses fixed, archived predictions; detector training notebooks, model weights, feature encoders, input-preparation code, and inference implementations are not included.
+The repository provides reconstruction code, precondition diagnostics, independent annotation audit materials, robustness experiments, and fixed-prediction evaluation. The adapted DualSTGNN-HFA training notebook, checkpoint, feature encoders, inference implementation, and graph inputs are provided separately. Exact regeneration of the archived predictions has not been independently verified.
 
 ## Repository structure
 
 ```text
 data/
   original/                         # Original labels, corrected CSV parsing
-  refined/                          # Refined labels from the current reconstruction
+  refined/                          # Official labels plus candidate annotations
 core/                               # Reconstruction, corroboration, Figures 2–3
 experiments/
-  independent_audit/                # Example response from one auditor
+  tree-out/                         # Archived sampling inputs
+  independent_audit/                # 64 cases, three auditors, sampling and analysis
+  precondition_checks/              # P1–P4 diagnostics and assignment ledger
   random_anchor/                    # Random-anchor and PID-gap comparisons
   anchor_contamination/             # Anchor contamination and action-level analysis
   controlled_missing_record_and_temporal/
@@ -32,7 +34,7 @@ experiments/
   darpa_applicability/               # THEIA and TRACE applicability checks
 ```
 
-This README provides the instructions for all components. Preserve their input files, expected results, dependency specifications, checksums, internal directory structure and original CSV delimiters. A separate README for each component is not required.
+Run commands from the repository root unless stated otherwise. Preserve input files, expected results, dependency specifications, checksums, internal directory structure, row ordering, and original CSV delimiters.
 
 ## Data
 
@@ -48,7 +50,7 @@ The original dataset is CICAPT-IIoT 2024, released by the Canadian Institute for
 | `data/original/Phase2_Provenance.csv` | Phase 2 capture with corrected CSV parsing and unchanged official labels |
 | `data/refined/Phase2_Provenance_corrected.csv` | Current complete refined export |
 
-The official label column is preserved; the new label is stored in `label_corrected`. The current and historical refined exports have different schemas and must not be substituted for one another.
+The official label column is preserved; the candidate annotation is stored separately in `label_corrected`. A change from 0 to 1 represents a reconstruction assignment conditional on the available evidence, not an operationally verified label. The current and historical refined exports have different schemas and must not be substituted for one another.
 
 ### Dataset SHA-256
 
@@ -64,7 +66,8 @@ Obtain third-party datasets from their authorized sources and preserve their ori
 ## Requirements
 
 - Python 3.12 for the core reconstruction and shared anchor experiments.
-- Python 3.10+ for controlled missing-record and temporal experiments.
+- Python 3.10+ for the independent audit (standard library only), controlled missing-record and temporal experiments.
+- Python with pandas, NumPy and SciPy for precondition checks (verified with Python 3.12).
 - Python 3.10.12 and the pinned dependencies for comparative classifiers.
 - Python 3.10+ and pandas for the original confusion-matrix evaluation.
 
@@ -86,11 +89,101 @@ python core/scripts/plot_figures.py core/results/reconstruction/process_labels.c
 
 The reconstruction generates `ghost_decisions.csv`, `promoted_processes.csv`, `process_labels.csv` and `Phase2_Provenance_corrected.csv`. Corroboration reads the saved label and missing-parent ledgers and the original capture, and writes its six evidence/summary CSVs and a run manifest separately. Corroboration never changes the reconstruction output.
 
+#### 1.1 Precondition checks — Sections 4.4, 5.1 and Table 25
+
+Run from the repository root:
+
+```bash
+python3 -m pip install -r experiments/precondition_checks/requirements.txt
+python3 experiments/precondition_checks/precondition_checks.py \
+  data/original/Phase2_Provenance.csv \
+  --out experiments/precondition_checks/reproduced_results
+```
+
+The script examines the original Phase 2 export and reconstructs candidate assignments without using existing corrected labels. It identifies PIDs with multiple PPIDs, executable images or disconnected same-PID provenance components automatically.
+
+| Check | Phase 2 result |
+| --- | --- |
+| P1 — PID reuse | 12,443 distinct PIDs; one with multiple PPIDs, 224 with multiple executable images, none with disconnected same-PID components |
+| P2 — PID namespace | 24,839 syscall process records; no namespace field; capture-specific mapping not independently verified |
+| P3 — Timestamp ordering | 57 adjacent start-time reversals overall; none within accepted families; no available lower-PID start-time inversion at the 50 distinct accepted anchors |
+| P4 — Capture-boundary screening | Earliest recorded child among 51 accepted missing parents appears 711.902 s after capture onset |
+
+Compare with the archived CSVs in `experiments/precondition_checks/results/`:
+
+- `summary.csv`: aggregate precondition and reconstruction diagnostics.
+- `recorded_pid_identity_checks.csv`, `identity_review_records.csv`, `identity_review_edges.csv`: identity continuity and automatically identified records and edges requiring review.
+- `namespace_checks.csv`: namespace fields and coverage, if present.
+- `missing_parent_checks.csv`: ordering and boundary evidence for all 485 missing parents.
+- `candidate_assignment_checks.csv`: the 7,052 individual recovered assignments, including anchor, missing parent, local timing, corroboration, and unresolved identity and namespace checks.
+
+Same-PID provenance connectivity does not rule out unrecorded reuse. Observed execution times do not establish PID allocation times, and missing-parent identities and allocation times remain unobserved. The boundary distances are reported without introducing a tuned onset threshold. The ledger distinguishes candidate annotations from operationally verified labels; operational assignment remains abstained where the preconditions cannot be established. The diagnostic helper reproduces the same 51 accepted parent-to-anchor mappings as the archived reconstruction output on this capture.
+
 ### 2. Independent annotation validation
 
-The manuscript reports three auditors evaluating the same 64 stratified process cases (MOE 20%): 31 recovered processes, 17 rejected-family children and 16 matched benign controls. Sampling used a 90% confidence level, a conservative proportion of 0.5, and the Cochran finite population correction for the applicable strata. Agreement was calculated before majority-vote aggregation.
+Three auditors independently assessed the same 64 stratified cases (nominal MOE 20%): 31 recovered processes, 17 rejected-family children and 16 executable-matched benign controls. Sampling without replacement used seed 20261201, a 90% confidence level, a conservative proportion of 0.5 and Cochran's finite population correction for the applicable strata. The nominal margin of error does not apply to the entire recovered population or to agreement statistics.
 
-The public repository provides an anonymized example response from one auditor in `experiments/independent_audit/`, to illustrate the annotation format and individual assessment. The sampling and analysis scripts, complete auditor response set, and researcher-only case maps are not included. The example alone cannot reproduce the aggregate agreement statistics or majority-vote results in Table 6. The full annotation methodology and reported findings are described in Section 5.3 of the manuscript.
+The auditors used identical case evidence and guidelines without access to the official or refined labels or the other auditors' judgments before submission. Assessments distinguish campaign membership (Q1), malicious action (Q2), and process-family attribution (Q3). Responses are Yes, No or Cannot determine; Q3 is not applicable when no reference process is provided. Agreement is calculated before majority voting, which requires at least two matching judgments.
+
+#### 2.1 Sampling
+
+The archived reconstruction outputs are retained in their original row order:
+
+```text
+experiments/
+  tree-out/
+    ghost_decisions.csv
+    process_labels.csv
+    promoted_processes.csv
+  independent_audit/
+    audit_sampling.py
+    AUDITOR_GUIDE.docx
+    ANSWERS-template.xlsx
+    Technical Reference – MITRE Caldera.docx
+    case/                           # 64 case evidence documents
+    audit_result/
+      analyze_audit.py
+      MOE_20/
+        PRIVATE_CASE_MAP.csv
+        A1.csv
+        A2.csv
+        A3.csv
+```
+
+Run from the repository root:
+
+```bash
+python3 experiments/independent_audit/audit_sampling.py
+```
+
+The script reads the three CSVs from `experiments/tree-out/` and writes `experiments/independent_audit/sampling_results/MOE_20/PRIVATE_CASE_MAP.csv`. It preserves the historical nested draws internally to reproduce the original case identifiers; only the final 64-case sample is written. The regenerated map matches the archived map by case identifier, PID, reference PID, group and other sampling fields. Do not renumber the cases or overwrite the archived audit inputs.
+
+The historical filename `PRIVATE_CASE_MAP.csv` identifies the researcher-only map used during the audit; it is released after the assessment for reproducibility. It contains the original and refined labels and the mapping between anonymized case identifiers and process records.
+
+#### 2.2 Analysis — Section 5.3 / Table 6
+
+The complete individual judgments are provided as A1, A2 and A3, together with their case evidence and guidelines. Run:
+
+```bash
+python3 experiments/independent_audit/audit_result/analyze_audit.py 20
+```
+
+The script validates the 64 case identifiers and individual responses, then writes the following under `audit_result/MOE_20/`:
+
+- `agreement.csv` — pre-aggregation pairwise agreement and Fleiss' kappa.
+- `initial_counts.csv` and `relationship_counts_initial.csv` — counts before voting.
+- `majority_votes.csv` and `final_counts.csv` — individual votes and final majority counts.
+- `table6.md` — reproduced manuscript table.
+
+Expected overall agreement:
+
+| Question | Eligible cases | Pairwise agreement | Fleiss' kappa |
+| --- | ---: | ---: | ---: |
+| Q1 | 64 | 92.71% | 0.8647 |
+| Q2 | 64 | 87.50% | 0.7289 |
+| Q3 | 57 | 76.61% | 0.6077 |
+
+Seven cases without reference processes are excluded from Q3. The recovered group yields Q1 = 30/0/1, Q2 = 19/12/0 and Q3 = 30/0/1 (Yes/No/Cannot determine). The audit supports candidate annotations in the sampled cases; it does not establish exact historical ancestry or population-wide annotation accuracy.
 
 ### 3. Reconstruction robustness experiments
 
@@ -283,7 +376,7 @@ python full_confusion_matrix_eval.py \
 cd ../..
 ```
 
-Compare the generated `official.txt` and `refined.txt` with those in `expected/`. Use the record-level Phase 1 and Phase 2 confusion matrices for Table 14. Tables 12–13 (detector configuration and offline testing), Table 15 (sensitivity analysis), and the full Table 16 residual-alert breakdown are outside the reproduction scope of this original script. No additional detector package is required for Table 14.
+Compare the generated `official.txt` and `refined.txt` with those in `expected/`. Use the record-level Phase 1 and Phase 2 confusion matrices for Table 14. Tables 12–13 (detector configuration and offline diagnostic testing), Table 15 (sensitivity analysis), and the full Table 16 residual-alert breakdown are outside the reproduction scope of this original script. No additional detector package is required for Table 14. For Table 15, the 10% hypothetical error scenario gives 12,862 true-positive records out of 14,534 alerts, or 88.50% precision (rounded to two decimal places).
 
 The archived prediction files have the following SHA-256 checksums:
 
@@ -291,6 +384,35 @@ The archived prediction files have the following SHA-256 checksums:
 3bd09599c9f503a522e4f1f3b725746de29c3f9b2855e07cf3e7497bb496ab00  inputs/inference_alerts_phase1_default.jsonl
 ad06d0add6ea365c91c07533785560ba6dcc3e4c48ecba66f1ca5fe1161f88a0  inputs/inference_alerts_phas2_default.jsonl
 ```
+
+#### 4.1 Adapted DualSTGNN-HFA materials (provided separately)
+
+The downstream case study uses an adapted DualSTGNN-HFA model from a preliminary multi-stage detection study. It is not an exact reproduction of the original DualSTGNN paper. The adapted model uses a macro-stage head and a binary head, with class-stratified random splitting after augmentation rather than the temporal splitting described in the original study.
+
+Table 13 reports **offline diagnostic results on a contaminated test split**, not independent held-out performance. The adapted implementation has training and validation label collisions, augmented training copies of 30.1% of test source windows, and cross-split node identities. Augmentation before splitting poses a potential risk in the original study as well, but the extent of overlap in that study cannot be established from its published description. These limitations do not change the fixed predictions used for Table 14.
+
+The separate training notebook (`DualSTGNN_HFA_MacroStage_APT_v1_1_augfirst.ipynb`) and inference archive contain the adapted training implementation, trained checkpoint, feature encoders, inference scripts, four graph input CSVs and archived predictions. Keep the inference archive's internal directory layout.
+
+For an attempted inference run, extract the separate inference archive and run from its root:
+
+```bash
+python3 -m pip install -r requirements.txt
+sha256sum -c checksums.sha256
+mkdir -p results
+python3 run_inference_patched.py --model dualstgnn_hfa_macrostage_best.pt --encoders feature_encoders.pkl --nodes inputs/live_nodes_phase1.csv --edges inputs/live_edges_phase1.csv --once --centres all --lookback 4400 --threshold 0.75 --out results/phase1.jsonl
+python3 run_inference_patched.py --model dualstgnn_hfa_macrostage_best.pt --encoders feature_encoders.pkl --nodes inputs/live_nodes_phase2.csv --edges inputs/live_edges_phase2.csv --once --centres all --lookback 4327 --threshold 0.75 --out results/phase2.jsonl
+```
+
+Use a compatible PyTorch/PyTorch Geometric environment and new output filenames because the script appends to existing JSONL files. These commands are provisional: the original invocation and exact regeneration of the archived JSONL files have not been independently verified. The four bundled graph inputs have the following checksums:
+
+```text
+e50a51503b92ab85ab0cf195f96a5459dbe07345f95a8273e0f3db6c0444c9a7  inputs/live_nodes_phase1.csv
+77cef3aac2e8acfe3bbbe30fc582e1ddef8659df869bb6286b7a9723b0d3c2e8  inputs/live_edges_phase1.csv
+08a409f65e01231412df7a8eb0ae51d51008ed6b9801f4e730294463e223fb30  inputs/live_nodes_phase2.csv
+b671fa408d0fd6703b1c6e58ac7125f549495af861ea41b27be292db0111b0e1  inputs/live_edges_phase2.csv
+```
+
+The archived inference records remain the authoritative inputs for the reproducible fixed-prediction rescore in Section 4 above.
 
 ### 5. Comparative classifiers
 
@@ -341,10 +463,12 @@ The TRACE CSV is large; the original diagnostic scripts filter to SUBJECT_PROCES
 | Component | Manuscript results |
 | --- | --- |
 | Core reconstruction and corroboration | Sections 4, 5.1–5.2; Tables 3–5; Figures 2–3 |
-| Independent annotation validation (example only) | Section 5.3; Table 6 |
+| CICAPT-IIoT precondition checks and assignment ledger | Sections 4.4, 5.1; CICAPT-IIoT column of Table 25 |
+| Independent annotation validation (sampling, all three responses and analysis) | Section 5.3; Table 6 and agreement statistics |
 | Random anchor and anchor contamination | Section 5.4.1; Tables 7–10 |
 | Controlled missing-record and temporal extension | Section 5.4.2; Table 11 |
 | Original detector evaluation (archived predictions) | Section 5.5; Table 14 |
+| Adapted detector materials (separate; offline diagnostic only) | Sections 5.5–5.5.1; Tables 12–13 |
 | Comparative classifier experiment | Section 5.7; Tables 17–24 |
 | DARPA applicability checks | Section 5.8; Table 25 |
 
