@@ -22,7 +22,7 @@ data/
   original/                         # Original labels, corrected CSV parsing
   refined/                          # Official labels plus candidate annotations
 core/                               # Reconstruction, corroboration, Figures 2–3
-experiments/
+experiment/
   tree-out/                         # Archived sampling inputs
   independent_audit/                # 64 cases, three auditors, sampling and analysis
   precondition_checks/              # P1–P4 diagnostics and assignment ledger
@@ -94,10 +94,10 @@ The reconstruction generates `ghost_decisions.csv`, `promoted_processes.csv`, `p
 Run from the repository root:
 
 ```bash
-python3 -m pip install -r experiments/precondition_checks/requirements.txt
-python3 experiments/precondition_checks/precondition_checks.py \
+python3 -m pip install -r experiment/precondition_checks/requirements.txt
+python3 experiment/precondition_checks/precondition_checks.py \
   data/original/Phase2_Provenance.csv \
-  --out experiments/precondition_checks/reproduced_results
+  --out experiment/precondition_checks/reproduced_results
 ```
 
 The script examines the original Phase 2 export and reconstructs candidate assignments without using existing corrected labels. It identifies PIDs with multiple PPIDs, executable images or disconnected same-PID provenance components automatically.
@@ -109,7 +109,7 @@ The script examines the original Phase 2 export and reconstructs candidate assig
 | P3 — Timestamp ordering | 57 adjacent start-time reversals overall; none within accepted families; no available lower-PID start-time inversion at the 50 distinct accepted anchors |
 | P4 — Capture-boundary screening | Earliest recorded child among 51 accepted missing parents appears 711.902 s after capture onset |
 
-Compare with the archived CSVs in `experiments/precondition_checks/results/`:
+Compare with the archived CSVs in `experiment/precondition_checks/results/`:
 
 - `summary.csv`: aggregate precondition and reconstruction diagnostics.
 - `recorded_pid_identity_checks.csv`, `identity_review_records.csv`, `identity_review_edges.csv`: identity continuity and automatically identified records and edges requiring review.
@@ -130,7 +130,7 @@ The auditors used identical case evidence and guidelines without access to the o
 The archived reconstruction outputs are retained in their original row order:
 
 ```text
-experiments/
+experiment/
   tree-out/
     ghost_decisions.csv
     process_labels.csv
@@ -153,10 +153,10 @@ experiments/
 Run from the repository root:
 
 ```bash
-python3 experiments/independent_audit/audit_sampling.py
+python3 experiment/independent_audit/audit_sampling.py
 ```
 
-The script reads the three CSVs from `experiments/tree-out/` and writes `experiments/independent_audit/sampling_results/MOE_20/PRIVATE_CASE_MAP.csv`. It preserves the historical nested draws internally to reproduce the original case identifiers; only the final 64-case sample is written. The regenerated map matches the archived map by case identifier, PID, reference PID, group and other sampling fields. Do not renumber the cases or overwrite the archived audit inputs.
+The script reads the three CSVs from `experiment/tree-out/` and writes `experiment/independent_audit/sampling_results/MOE_20/PRIVATE_CASE_MAP.csv`. It preserves the historical nested draws internally to reproduce the original case identifiers; only the final 64-case sample is written. The regenerated map matches the archived map by case identifier, PID, reference PID, group and other sampling fields. Do not renumber the cases or overwrite the archived audit inputs.
 
 The historical filename `PRIVATE_CASE_MAP.csv` identifies the researcher-only map used during the audit; it is released after the assessment for reproducibility. It contains the original and refined labels and the mapping between anonymized case identifiers and process records.
 
@@ -165,7 +165,7 @@ The historical filename `PRIVATE_CASE_MAP.csv` identifies the researcher-only ma
 The complete individual judgments are provided as A1, A2 and A3, together with their case evidence and guidelines. Run:
 
 ```bash
-python3 experiments/independent_audit/audit_result/analyze_audit.py 20
+python3 experiment/independent_audit/audit_result/analyze_audit.py 20
 ```
 
 The script validates the 64 case identifiers and individual responses, then writes the following under `audit_result/MOE_20/`:
@@ -198,12 +198,12 @@ Run from the repository root:
 ```bash
 export PYTHONPATH="$PWD/core/scripts:${PYTHONPATH:-}"
 
-python experiments/random_anchor/scripts/random_anchor_test.py \
+python experiment/random_anchor/scripts/random_anchor_test.py \
   --phase2 data/original/Phase2_Provenance.csv \
   --phase1 data/original/Phase1_Provenance.csv \
   --draws 1000 \
   --seed 42 \
-  --out experiments/random_anchor/results
+  --out experiment/random_anchor/results
 ```
 
 The experiment selects 110 distinct anchors per draw from 4,941 Phase 1 and 5,281 Phase 2 candidate PIDs. Phase 2 excludes originally labeled and recovered PIDs.
@@ -230,13 +230,13 @@ Run from the repository root:
 ```bash
 export PYTHONPATH="$PWD/core/scripts:${PYTHONPATH:-}"
 
-python experiments/anchor_contamination/scripts/anchor_contamination.py \
+python experiment/anchor_contamination/scripts/anchor_contamination.py \
   data/original/Phase2_Provenance.csv \
-  experiments/anchor_contamination/inputs/ground_truth_phase2.csv \
-  experiments/anchor_contamination/inputs/attack_info.csv \
+  experiment/anchor_contamination/inputs/ground_truth_phase2.csv \
+  experiment/anchor_contamination/inputs/attack_info.csv \
   --draws 1000 \
   --seed 42 \
-  --out experiments/anchor_contamination/results
+  --out experiment/anchor_contamination/results
 ```
 
 Each condition uses 1,000 draws and 110 total anchors. Partial contamination replaces 6, 11, or 22 official anchors with randomly selected PIDs, corresponding to nominal contamination levels of 5%, 10%, and 20%.
@@ -273,7 +273,7 @@ The inventory records parent and child PID–PPID relationships, original labels
 Run from the repository root:
 
 ```bash
-cd experiments/controlled_missing_record_and_temporal
+cd experiment/controlled_missing_record_and_temporal
 
 python scripts/controlled_missing_record.py \
   ../../data/original/Phase2_Provenance.csv \
@@ -304,7 +304,7 @@ The temporal width is calculated using the timestamps of the nearest recorded pr
 Run from the repository root:
 
 ```bash
-cd experiments/controlled_missing_record_and_temporal
+cd experiment/controlled_missing_record_and_temporal
 
 python scripts/temporal_extension.py \
   ../../data/original/Phase2_Provenance.csv \
@@ -340,7 +340,7 @@ Generated results are stored under `results/`. The supplied `expected/` director
 
 The original script evaluates the same archived DualSTGNN-HFA predictions against the official and refined labels. It does not perform detector training or inference.
 
-Use the existing `experiments/Detector Evaluation/` folder. Place the two archived prediction files in its existing `inputs/` directory alongside the supplied ground-truth files:
+Use the existing `experiment/Detector Evaluation/` folder. Place the two archived prediction files in its existing `inputs/` directory alongside the supplied ground-truth files:
 
 ```text
 Detector Evaluation/
@@ -360,7 +360,7 @@ The Phase 1 and Phase 2 JSONL files contain 10,117 and 29,591 archived decisions
 From the repository root:
 
 ```bash
-cd "experiments/Detector Evaluation"
+cd "experiment/Detector Evaluation"
 python -m pip install pandas
 
 python full_confusion_matrix_eval.py \
@@ -419,17 +419,17 @@ The archived inference records remain the authoritative inputs for the reproduci
 From the repository root:
 
 ```bash
-cd experiments/comparative_classifier
+cd experiment/comparative_classifier
 python -m pip install -r requirements.txt
 python comparative_classifier_experiment.py inputs/Phase2_Provenance_corrected.csv inputs/campaign_action_mapping.csv inputs/attack_info.csv --out results
 cd ../..
 ```
 
-Use the original historical dataset retained in this component. The supplied `inputs/campaign_action_mapping.csv` is identical to `experiments/anchor_contamination/results/campaign_action_mapping.csv`, generated by `anchor_contamination.py`. It associates recovered processes with campaign actions for action-level and process-family evaluation. The archived `expected/run_manifest.json` retains the original execution paths and script hash. Add `--prepare-only` for data preparation and split verification only (use a separate output directory). The original experiment compares official and refined training labels across representations, eight classifiers and grouped/tactic-holdout protocols.
+Use the original historical dataset retained in this component. The supplied `inputs/campaign_action_mapping.csv` is identical to `experiment/anchor_contamination/results/campaign_action_mapping.csv`, generated by `anchor_contamination.py`. It associates recovered processes with campaign actions for action-level and process-family evaluation. The archived `expected/run_manifest.json` retains the original execution paths and script hash. Add `--prepare-only` for data preparation and split verification only (use a separate output directory). The original experiment compares official and refined training labels across representations, eight classifiers and grouped/tactic-holdout protocols.
 
 ### 6. DARPA applicability checks
 
-Obtain the external extracted DARPA Transparent Computing E3 capture CSVs and place them in `experiments/darpa_applicability/inputs/`:
+Obtain the external extracted DARPA Transparent Computing E3 capture CSVs and place them in `experiment/darpa_applicability/inputs/`:
 
 - `theia-full.csv`: THEIA, extracted from `ta1-theia-e3-official-6r.json`.
 - `trace-full.csv`: TRACE, 13 April 2018 slice, from `ta1-trace-e3-official-1.json` and its .1–.6 members.
@@ -437,7 +437,7 @@ Obtain the external extracted DARPA Transparent Computing E3 capture CSVs and pl
 The exact extracted CSV checksums are in `input_checksums.sha256`. To reproduce the THEIA extraction when the original archive is available, use the supplied `scripts/theia_extract_full.py`:
 
 ```bash
-cd experiments/darpa_applicability
+cd experiment/darpa_applicability
 python scripts/theia_extract_full.py inputs/theia-full.csv /path/to/ta1-theia-e3-official-6r.json.tar.gz
 cd ../..
 ```
@@ -445,7 +445,7 @@ cd ../..
 For the diagnostics, run from the repository root:
 
 ```bash
-cd experiments/darpa_applicability
+cd experiment/darpa_applicability
 python -m pip install -r requirements.txt
 sha256sum -c checksums.sha256
 sha256sum -c input_checksums.sha256
