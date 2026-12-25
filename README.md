@@ -19,6 +19,8 @@ The repository provides reconstruction code, precondition diagnostics, independe
 
 ```text
 Detector Evaluation/               # Original confusion-matrix evaluation
+training/
+inference/
 data/
   original/                         # Original labels, corrected CSV parsing
   refined/                          # Official labels plus candidate annotations
