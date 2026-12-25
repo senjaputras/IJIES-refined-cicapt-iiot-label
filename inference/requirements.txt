@@ -1,0 +1,6 @@
+# Original PyTorch/PyG and NumPy/pandas versions are not recorded in the bundle.
+torch
+torch-geometric
+numpy
+pandas
+scikit-learn==1.6.1
