@@ -391,7 +391,7 @@ The downstream case study uses an adapted DualSTGNN-HFA model from a preliminary
 
 Table 13 reports **offline diagnostic results on a contaminated test split**, not independent held-out performance. The adapted implementation has training and validation label collisions, augmented training copies of 30.1% of test source windows, and cross-split node identities. Augmentation before splitting poses a potential risk in the original study as well, but the extent of overlap in that study cannot be established from its published description. These limitations do not change the fixed predictions used for Table 14.
 
-The separate training notebook (`DualSTGNN_HFA_MacroStage_APT_v1_1_augfirst.ipynb`) and inference archive contain the adapted training implementation, trained checkpoint, feature encoders, inference scripts, four graph input CSVs and archived predictions. Keep the inference archive's internal directory layout.
+The separate training notebook (`DualSTGNN_HFA_MacroStage_APT_v1_1.ipynb`) and inference archive contain the adapted training implementation, trained checkpoint, feature encoders, inference scripts, four graph input CSVs and archived predictions. Keep the inference archive's internal directory layout.
 
 For an attempted inference run, extract the separate inference archive and run from its root:
 
